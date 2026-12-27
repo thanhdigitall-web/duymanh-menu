@@ -1,0 +1,4271 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu Nhận Nấu Tiệc Cuối Năm — Thực Phẩm Sạch Duy Mạnh (Duy Mạnh Foods)</title>
+  <meta name="description" content="Menu Nhận Nấu Tiệc Cuối Năm & Tiệc Tất Niên trọn gói của Duy Mạnh Foods Đà Nẵng: Thịt heo rừng tươi đạt OCOP 4 sao đầu tiên tại Đà Nẵng, mâm tiệc heo rừng đặc sản, quà biếu Tết Luxury. Đạt chuẩn ISO 22000:2018, HACCP, VietGAHP, VSATTP." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --forest: #123524;
+      --forest-mid: #1B4D35;
+      --forest-light: #EAF2ED;
+      --gold: #C6922B;
+      --gold-bright: #E2B454;
+      --gold-soft: #FBF4E4;
+      --ruby: #9E2A2B;
+      --ruby-soft: #FDF0F0;
+      --cream: #FAF7F0;
+      --paper: #FFFFFF;
+      --ink: #1C1A17;
+      --muted: #5C574E;
+      --line: #E6DEC8;
+      --line-soft: #EFE9D9;
+      --shadow-sm: 0 2px 10px rgba(18, 53, 36, 0.06);
+      --shadow-md: 0 12px 32px rgba(18, 53, 36, 0.10);
+      --shadow-lg: 0 24px 60px rgba(18, 53, 36, 0.16);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    [id] { scroll-margin-top: 74px; }
+    body {
+      font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(circle at 12% 0%, rgba(198, 146, 43, 0.09), transparent 36%),
+        radial-gradient(circle at 88% 12%, rgba(18, 53, 36, 0.07), transparent 40%),
+        #F2ECE0;
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ================= STICKY TOP UTILITY BAR ================= */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(18, 53, 36, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(226, 180, 84, 0.28);
+      color: #fff;
+    }
+    .topbar-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .topbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+    .topbar-brand img {
+      height: 30px;
+      width: auto;
+      background: #fff;
+      padding: 3px 7px;
+      border-radius: 6px;
+    }
+    .nav-pills {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      flex: 1;
+      min-width: 200px;
+    }
+    .nav-pills::-webkit-scrollbar { display: none; }
+    .nav-pills a {
+      color: rgba(255, 255, 255, 0.88);
+      text-decoration: none;
+      font-size: 0.76rem;
+      font-weight: 500;
+      padding: 6px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+      border: 1px solid transparent;
+    }
+    .nav-pills a:hover {
+      background: rgba(226, 180, 84, 0.16);
+      border-color: rgba(226, 180, 84, 0.45);
+      color: var(--gold-bright);
+    }
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-left: auto;
+    }
+    .mode-switch {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid rgba(226, 180, 84, 0.35);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .mode-btn {
+      border: none;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.8);
+      font-family: inherit;
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .mode-btn.active {
+      background: linear-gradient(135deg, #E2B454, #C18A22);
+      color: #1A1203;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    }
+    .mode-btn:not(.active):hover {
+      color: #FFF4D4;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    /* ================= 3D FLIPBOOK MENU STAGE ================= */
+    .flip-stage-wrap {
+      min-height: calc(100vh - 58px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 18px 20px 24px;
+      background:
+        radial-gradient(circle at 50% 42%, rgba(226, 180, 84, 0.14), transparent 58%),
+        radial-gradient(circle at 18% 15%, rgba(18, 53, 36, 0.14), transparent 45%),
+        radial-gradient(circle at 82% 85%, rgba(18, 53, 36, 0.12), transparent 45%),
+        linear-gradient(180deg, #EAE2D1 0%, #DFD4BE 100%);
+      border-bottom: 2px solid rgba(198, 146, 43, 0.38);
+      overflow-x: hidden;
+    }
+    .scroll-down-cta {
+      margin-top: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 18px;
+      border-radius: 999px;
+      background: var(--forest);
+      color: #FDE9B6;
+      border: 1px solid var(--gold);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 6px 18px rgba(18, 53, 36, 0.18);
+      transition: all 0.2s ease;
+    }
+    .scroll-down-cta:hover {
+      background: var(--forest-mid);
+      transform: translateY(2px);
+    }
+    .flip-chapter-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+      max-width: 1120px;
+    }
+    .chap-btn {
+      border: 1px solid #D3C3A1;
+      background: rgba(255, 253, 247, 0.85);
+      color: var(--forest);
+      font-family: inherit;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .chap-btn:hover { border-color: var(--gold); background: #fff; }
+    .chap-btn.active {
+      background: var(--forest);
+      color: #FDE8B4;
+      border-color: var(--forest);
+      box-shadow: 0 4px 12px rgba(18, 53, 36, 0.22);
+    }
+
+    .book-arena {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 1260px;
+      gap: 18px;
+    }
+    .flip-arrow {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 1.5px solid #D4C199;
+      background: rgba(255, 253, 247, 0.94);
+      color: var(--forest);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(18, 53, 36, 0.14);
+      transition: all 0.2s ease;
+      flex-shrink: 0;
+      z-index: 20;
+    }
+    .flip-arrow:hover:not(:disabled) {
+      background: var(--forest);
+      color: var(--gold-bright);
+      border-color: var(--gold);
+      transform: scale(1.06);
+    }
+    .flip-arrow:disabled {
+      opacity: 0.32;
+      cursor: not-allowed;
+      box-shadow: none;
+    }
+
+    .book-viewport {
+      perspective: 2400px;
+      width: 1080px;
+      max-width: calc(100vw - 150px);
+      height: min(695px, calc(100vh - 185px));
+      min-height: 555px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .book {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      transition: transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .book.state-cover { transform: translateX(-25%); }
+    .book.state-back { transform: translateX(25%); }
+    .book.state-open { transform: translateX(0); }
+
+    /* Ambient book drop shadow */
+    .book::after {
+      content: "";
+      position: absolute;
+      inset: 14px 10px -14px;
+      background: radial-gradient(ellipse at center, rgba(15, 32, 22, 0.32) 0%, transparent 72%);
+      filter: blur(14px);
+      z-index: -1;
+      pointer-events: none;
+      transition: opacity 0.4s ease;
+    }
+    .book.state-cover::after { left: 50%; right: 6px; }
+    .book.state-back::after { left: 6px; right: 50%; }
+
+    .leaf {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      width: 50%;
+      height: 100%;
+      transform-origin: left center;
+      transform-style: preserve-3d;
+      transition: transform 0.82s cubic-bezier(0.645, 0.045, 0.355, 1);
+      cursor: pointer;
+    }
+    .leaf.flipped {
+      transform: rotateY(-180deg);
+    }
+    .leaf.flipped .page-front { pointer-events: none; }
+    .leaf:not(.flipped) .page-back { pointer-events: none; }
+
+    .page-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      background: var(--cream);
+      border: 1px solid #D7C7A3;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .page-front {
+      border-radius: 3px 16px 16px 3px;
+      box-shadow:
+        inset 18px 0 28px -18px rgba(18, 35, 24, 0.24),
+        4px 0 0 #EDE6D6,
+        7px 0 0 #E0D6C1,
+        12px 14px 28px rgba(15, 32, 22, 0.16);
+    }
+    .page-back {
+      transform: rotateY(180deg);
+      border-radius: 16px 3px 3px 16px;
+      box-shadow:
+        inset -18px 0 28px -18px rgba(18, 35, 24, 0.24),
+        -4px 0 0 #EDE6D6,
+        -7px 0 0 #E0D6C1,
+        -12px 14px 28px rgba(15, 32, 22, 0.16);
+    }
+
+    /* Inner scrollable content area for each book page */
+    .fp-inner {
+      flex: 1;
+      overflow-y: auto;
+      padding: 18px 20px 14px;
+      scrollbar-width: thin;
+      scrollbar-color: #D2BF96 transparent;
+    }
+    .fp-inner::-webkit-scrollbar { width: 5px; }
+    .fp-inner::-webkit-scrollbar-thumb { background: #D2BF96; border-radius: 99px; }
+
+    .fp-footer {
+      padding: 7px 18px;
+      border-top: 1px solid var(--line);
+      background: #F6F0E2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.69rem;
+      color: var(--muted);
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+    .fp-footer strong { color: var(--forest); }
+
+    /* Cover & Back Cover Luxury Hardcover */
+    .cover-face {
+      background:
+        radial-gradient(circle at 78% 18%, rgba(226, 180, 84, 0.24), transparent 44%),
+        radial-gradient(circle at 20% 82%, rgba(44, 128, 84, 0.28), transparent 48%),
+        linear-gradient(155deg, #0B2417 0%, #133A26 52%, #0E2B1C 100%);
+      color: #FFFDF7;
+      border: 2px solid #C6922B;
+      padding: 22px;
+      justify-content: space-between;
+    }
+    .leaf > .cover-face {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+    .cover-face::before {
+      content: "";
+      position: absolute;
+      inset: 11px;
+      border: 1.5px solid rgba(226, 180, 84, 0.55);
+      border-radius: 10px;
+      pointer-events: none;
+    }
+    .cover-face::after {
+      content: "";
+      position: absolute;
+      inset: 16px;
+      border: 1px dashed rgba(226, 180, 84, 0.28);
+      border-radius: 7px;
+      pointer-events: none;
+    }
+    .cover-content {
+      position: relative;
+      z-index: 2;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+      padding: 12px 14px 8px;
+    }
+    .cover-logo-plaque {
+      background: #fff;
+      padding: 10px 20px;
+      border-radius: 12px;
+      border: 2px solid var(--gold-bright);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+    }
+    .cover-logo-plaque img { height: 48px; width: auto; display: block; }
+    .cover-kicker {
+      font-size: 0.7rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .cover-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2.25rem;
+      font-weight: 800;
+      line-height: 1.12;
+      color: #FFFDF7;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.32);
+    }
+    .cover-sub {
+      font-size: 0.86rem;
+      color: rgba(255, 248, 230, 0.88);
+      font-style: italic;
+      margin-top: 8px;
+      max-width: 380px;
+    }
+    .cover-medallions {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      margin: 6px 0;
+    }
+    .cover-medallion {
+      width: 96px;
+      text-align: center;
+    }
+    .cover-medallion img {
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2.5px solid var(--gold-bright);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.36);
+      display: block;
+      margin: 0 auto 5px;
+    }
+    .cover-medallion span {
+      display: block;
+      font-size: 0.66rem;
+      font-weight: 600;
+      color: #FDE7B2;
+      line-height: 1.25;
+    }
+    .cover-cert-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 16px;
+      border-radius: 999px;
+      background: rgba(226, 180, 84, 0.16);
+      border: 1px solid rgba(226, 180, 84, 0.55);
+      color: #FDE8B4;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+    .cover-open-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 22px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #E7BC60, #C18820);
+      color: #1A1203;
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 800;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.34);
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+    .cover-open-cta:hover { transform: translateY(-2px); filter: brightness(1.06); }
+    .cover-meta-foot {
+      font-size: 0.72rem;
+      color: rgba(255, 250, 236, 0.78);
+      line-height: 1.5;
+    }
+    /* Animated page-curl cue on front cover */
+    .corner-curl {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 44px;
+      height: 44px;
+      background: linear-gradient(315deg, #EFE7D5 48%, #C6922B 50%, rgba(255,255,255,0.18) 54%, transparent 62%);
+      border-bottom-right-radius: 14px;
+      pointer-events: none;
+      z-index: 4;
+      animation: curlPulse 2.4s ease-in-out infinite;
+    }
+    @keyframes curlPulse {
+      0%, 100% { width: 42px; height: 42px; opacity: 0.85; }
+      50% { width: 54px; height: 54px; opacity: 1; }
+    }
+
+    /* Compact Typography Inside Book Pages */
+    .fp-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 9px;
+      margin-bottom: 11px;
+      border-bottom: 2px solid var(--gold);
+    }
+    .fp-head-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+    .fp-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: var(--forest);
+      color: var(--gold-bright);
+      font-weight: 800;
+      font-size: 0.78rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .fp-head h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--forest);
+      line-height: 1.15;
+    }
+    .fp-head small {
+      display: block;
+      font-size: 0.69rem;
+      color: var(--muted);
+      margin-top: 1px;
+    }
+    .fp-pill {
+      font-size: 0.64rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--forest-light);
+      color: var(--forest);
+      border: 1px solid rgba(18, 53, 36, 0.16);
+      white-space: nowrap;
+    }
+    .fp-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .fp-table th {
+      background: #F3ECDC;
+      color: var(--forest);
+      font-size: 0.64rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 7px;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+    }
+    .fp-table th.r, .fp-table td.r { text-align: right; }
+    .fp-table th.c, .fp-table td.c { text-align: center; }
+    .fp-table td {
+      padding: 6.5px 7px;
+      font-size: 0.77rem;
+      border-bottom: 1px solid var(--line-soft);
+      vertical-align: middle;
+    }
+    .fp-table tr:last-child td { border-bottom: none; }
+    .fp-table .sub-row td {
+      background: #FBF4E3;
+      color: #8B5E0B;
+      font-size: 0.66rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 5px 7px;
+    }
+    .fp-item-title {
+      font-weight: 600;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+      line-height: 1.25;
+    }
+    .fp-item-sub {
+      display: block;
+      font-size: 0.66rem;
+      color: var(--muted);
+      margin-top: 1px;
+      line-height: 1.3;
+    }
+    .fp-tag {
+      font-size: 0.58rem;
+      font-weight: 700;
+      padding: 2px 5px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      background: var(--forest-light);
+      color: var(--forest);
+    }
+    .fp-tag.ocop { background: var(--ruby); color: #FFF4D4; }
+    .fp-tag.wait { background: #FFF2D8; color: #8F5A00; }
+    .fp-add {
+      width: 23px;
+      height: 23px;
+      border-radius: 6px;
+      border: 1px solid rgba(18, 53, 36, 0.22);
+      background: var(--forest-light);
+      color: var(--forest);
+      font-size: 0.88rem;
+      font-weight: 700;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .fp-add:hover { background: var(--forest); color: #fff; }
+
+    .fp-mini-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 9px;
+      margin-bottom: 10px;
+    }
+    .fp-mini-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: border-color 0.18s ease, transform 0.18s ease;
+    }
+    .fp-mini-card:hover { border-color: var(--gold); transform: translateY(-1px); }
+    .fp-mini-card img {
+      width: 100%;
+      height: 82px;
+      object-fit: cover;
+      display: block;
+    }
+    .fp-mini-card-body {
+      padding: 7px 9px;
+    }
+    .fp-mini-card-body strong {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--forest);
+      line-height: 1.25;
+    }
+    .fp-mini-card-body span {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: var(--ruby);
+      margin-top: 2px;
+    }
+
+    .fp-photo-strip {
+      display: grid;
+      gap: 7px;
+      margin-bottom: 9px;
+    }
+    .fp-photo-strip.cols-3 { grid-template-columns: repeat(3, 1fr); }
+    .fp-photo-strip.cols-4 { grid-template-columns: repeat(4, 1fr); }
+    .fp-photo-strip.cols-2 { grid-template-columns: repeat(2, 1fr); }
+    .fp-photo-tile {
+      position: relative;
+      border-radius: 8px;
+      overflow: hidden;
+      height: 70px;
+      border: 1px solid #DFD4BC;
+    }
+    .fp-photo-tile img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .fp-photo-tile span {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 12px 5px 4px;
+      background: linear-gradient(transparent, rgba(12, 31, 20, 0.88));
+      color: #fff;
+      font-size: 0.62rem;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .fp-cert-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 9px;
+    }
+    .fp-cert-item {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      padding: 8px;
+      cursor: pointer;
+      transition: border-color 0.18s ease;
+    }
+    .fp-cert-item:hover { border-color: var(--gold); }
+    .fp-cert-item img {
+      width: 44px;
+      height: 58px;
+      object-fit: cover;
+      border-radius: 5px;
+      border: 1px solid #DDD1B5;
+      flex-shrink: 0;
+    }
+    .fp-cert-item h4 {
+      font-size: 0.72rem;
+      color: var(--forest);
+      line-height: 1.22;
+      margin: 2px 0;
+    }
+    .fp-cert-item .c-code {
+      display: inline-block;
+      font-size: 0.59rem;
+      font-weight: 700;
+      color: var(--ruby);
+      background: var(--ruby-soft);
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+    .fp-cert-item p {
+      font-size: 0.63rem;
+      color: var(--muted);
+      line-height: 1.3;
+    }
+
+    .fp-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 9px;
+      margin-bottom: 12px;
+    }
+    .fp-stat {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 12px;
+      text-align: center;
+    }
+    .fp-stat strong {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.35rem;
+      color: var(--forest);
+      line-height: 1.1;
+    }
+    .fp-stat span { font-size: 0.7rem; color: var(--muted); font-weight: 600; }
+
+    /* ================= YEAR-END BANQUET SET CARDS ================= */
+    .festive-ribbon {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: linear-gradient(135deg, #A92224, #7D1518);
+      color: #FDE9B6;
+      border: 1px solid rgba(247, 214, 134, 0.65);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      box-shadow: 0 6px 16px rgba(125, 21, 24, 0.35);
+      margin-bottom: 6px;
+    }
+    .banquet-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 36px;
+    }
+    .banquet-card {
+      background: var(--paper);
+      border: 1.5px solid #DCCBA4;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .banquet-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--gold);
+    }
+    .banquet-card.featured {
+      border: 2px solid var(--gold);
+      box-shadow: 0 12px 30px rgba(198, 146, 43, 0.16);
+    }
+    .banquet-head {
+      background: linear-gradient(135deg, #123524 0%, #1C4F36 100%);
+      color: #FFFDF7;
+      padding: 15px 16px;
+      border-bottom: 2px solid var(--gold);
+      position: relative;
+    }
+    .banquet-card.featured .banquet-head {
+      background: linear-gradient(135deg, #7D171A 0%, #A32225 55%, #7D171A 100%);
+    }
+    .banquet-kicker {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold-bright);
+      margin-bottom: 3px;
+    }
+    .banquet-head h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.12rem;
+      font-weight: 800;
+      line-height: 1.2;
+      color: #FFFDF7;
+    }
+    .banquet-guests {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 0.71rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.15);
+      color: #FDE9B6;
+    }
+    .banquet-list {
+      list-style: none;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex: 1;
+      font-size: 0.8rem;
+      color: var(--ink);
+    }
+    .banquet-list li {
+      display: flex;
+      gap: 7px;
+      align-items: flex-start;
+      line-height: 1.42;
+    }
+    .banquet-list li::before {
+      content: "✦";
+      color: var(--gold);
+      font-size: 0.72rem;
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+    .banquet-foot {
+      padding: 12px 16px 14px;
+      background: #FAF5E8;
+      border-top: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .banquet-price {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--ruby);
+      line-height: 1.25;
+    }
+    .banquet-price small {
+      display: block;
+      font-size: 0.69rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .btn-banquet {
+      padding: 7px 12px;
+      border-radius: 9px;
+      border: none;
+      background: var(--forest);
+      color: #FFFDF7;
+      font-family: inherit;
+      font-size: 0.75rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+    .banquet-card.featured .btn-banquet {
+      background: linear-gradient(135deg, #D9A238, #B57D19);
+      color: #1A1203;
+    }
+    .btn-banquet:hover { filter: brightness(1.08); transform: translateY(-1px); }
+
+    /* Compact Banquet Set Cards Inside Flipbook Page 2 */
+    .fp-set-card {
+      background: #fff;
+      border: 1px solid #DFD2B2;
+      border-left: 3.5px solid var(--forest);
+      border-radius: 10px;
+      padding: 9px 11px;
+      margin-bottom: 8px;
+      box-shadow: 0 2px 8px rgba(18, 53, 36, 0.05);
+    }
+    .fp-set-card.vip {
+      border-left-color: var(--ruby);
+      background: linear-gradient(180deg, #FFFDF8 0%, #FDF5E6 100%);
+    }
+    .fp-set-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 5px;
+    }
+    .fp-set-top h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--forest);
+      line-height: 1.2;
+    }
+    .fp-set-card.vip .fp-set-top h4 { color: var(--ruby); }
+    .fp-set-dishes {
+      font-size: 0.7rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .fp-set-dishes strong { color: var(--ink); font-weight: 600; }
+
+    /* Banquet Booking Info Inputs inside Drawer */
+    .drawer-booking-box {
+      padding: 10px 18px 12px;
+      background: #FAF5E8;
+      border-bottom: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .drawer-booking-box label {
+      display: block;
+      font-size: 0.69rem;
+      font-weight: 700;
+      color: var(--forest);
+      margin-bottom: 3px;
+    }
+    .drawer-booking-box input {
+      width: 100%;
+      padding: 7px 9px;
+      border-radius: 8px;
+      border: 1px solid #D8C9A6;
+      background: #fff;
+      font-family: inherit;
+      font-size: 0.76rem;
+      color: var(--ink);
+      outline: none;
+    }
+    .drawer-booking-box input:focus { border-color: var(--forest); }
+
+    .flip-bottom-bar {
+      margin-top: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 0.76rem;
+      color: var(--forest);
+    }
+    .flip-page-indicator {
+      background: rgba(255, 253, 247, 0.9);
+      border: 1px solid #D3C3A1;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      color: var(--forest);
+    }
+    .flip-hint {
+      color: var(--muted);
+      font-size: 0.74rem;
+    }
+
+    /* Mobile Single-Page Flip Mode (< 920px) */
+    .mobile-flip-wrap { display: none; width: 100%; max-width: 480px; }
+    .mobile-flip-card {
+      background: var(--cream);
+      border-radius: 16px;
+      border: 1.5px solid #D4C199;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      min-height: 540px;
+      display: flex;
+      flex-direction: column;
+      animation: mobFlipIn 0.34s ease;
+    }
+    @keyframes mobFlipIn {
+      from { opacity: 0.35; transform: perspective(900px) rotateY(-12deg) scale(0.98); }
+      to { opacity: 1; transform: perspective(900px) rotateY(0) scale(1); }
+    }
+    .mobile-flip-card .cover-face {
+      position: relative;
+      flex: 1;
+      min-height: 540px;
+      display: flex;
+      flex-direction: column;
+    }
+    .mobile-flip-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .mobile-flip-nav button {
+      padding: 9px 15px;
+      border-radius: 999px;
+      border: 1px solid #C8B58A;
+      background: var(--forest);
+      color: #FFFDF7;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .mobile-flip-nav button:disabled { opacity: 0.35; }
+
+    @media (max-width: 920px) {
+      .book-arena { display: none; }
+      .flip-bottom-bar { display: none; }
+      .mobile-flip-wrap { display: block; }
+      .flip-stage-wrap { padding: 14px 12px 24px; justify-content: flex-start; }
+    }
+    .btn-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .btn-top:hover {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: rgba(226, 180, 84, 0.6);
+    }
+    .btn-top.gold {
+      background: linear-gradient(135deg, #D59E34, #B67D1B);
+      border-color: #E8C06C;
+      color: #1A1407;
+    }
+    .btn-top.gold:hover { filter: brightness(1.06); }
+    .cart-count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 19px;
+      height: 19px;
+      padding: 0 5px;
+      border-radius: 999px;
+      background: #123524;
+      color: #F8DF9F;
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+
+    /* ================= MAIN 1-PAGE DIGITAL MENU SHEET ================= */
+    .page-wrap {
+      max-width: 1220px;
+      margin: 26px auto 48px;
+      padding: 0 16px;
+    }
+    .menu-sheet {
+      background: var(--cream);
+      border-radius: 22px;
+      box-shadow: var(--shadow-lg);
+      border: 1.5px solid #D9C9A3;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* ================= MASTHEAD HERO ================= */
+    .masthead {
+      background:
+        radial-gradient(circle at 80% 15%, rgba(226, 180, 84, 0.22), transparent 46%),
+        radial-gradient(circle at 15% 85%, rgba(44, 122, 82, 0.30), transparent 45%),
+        linear-gradient(135deg, #0D291B 0%, #143A26 52%, #194730 100%);
+      color: #fff;
+      padding: 36px 40px 28px;
+      position: relative;
+      border-bottom: 3px solid var(--gold);
+    }
+    .masthead-top {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(226, 180, 84, 0.25);
+    }
+    .brand-logo-card {
+      background: #FFFFFF;
+      padding: 12px 18px;
+      border-radius: 14px;
+      border: 2px solid var(--gold-bright);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.24);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .brand-logo-card img {
+      height: 58px;
+      width: auto;
+      display: block;
+    }
+    .masthead-title {
+      text-align: center;
+    }
+    .company-kicker {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      margin-bottom: 6px;
+    }
+    .masthead-title h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.8rem, 3.2vw, 2.75rem);
+      font-weight: 800;
+      line-height: 1.15;
+      color: #FFFDF7;
+      letter-spacing: 0.01em;
+    }
+    .masthead-tagline {
+      margin-top: 8px;
+      font-size: 0.94rem;
+      color: rgba(255, 250, 236, 0.88);
+      font-style: italic;
+    }
+    .masthead-seal {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #F7DA8C, #C48A22 72%, #8C5E0E 100%);
+      color: #1D1404;
+      text-align: center;
+      padding: 10px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35), inset 0 0 0 3px rgba(255, 250, 230, 0.55);
+      flex-shrink: 0;
+    }
+    .masthead-seal .stars {
+      font-size: 0.75rem;
+      letter-spacing: 2px;
+      color: #7A1E14;
+      line-height: 1;
+    }
+    .masthead-seal .big {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.12rem;
+      font-weight: 800;
+      line-height: 1.1;
+      margin: 2px 0 3px;
+    }
+    .masthead-seal .small {
+      font-size: 0.57rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      line-height: 1.28;
+    }
+
+    .masthead-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 20px;
+      padding-top: 18px;
+      font-size: 0.84rem;
+      color: rgba(255, 252, 244, 0.92);
+    }
+    .meta-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 22px;
+    }
+    .meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .meta-item svg {
+      width: 15px;
+      height: 15px;
+      color: var(--gold-bright);
+      flex-shrink: 0;
+    }
+    .meta-item a {
+      color: #FFF4D4;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .meta-item a:hover { text-decoration: underline; }
+
+    /* ================= 4 TRUST PILLARS STRIP ================= */
+    .pillars-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+    }
+    .pillar {
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-right: 1px solid var(--line-soft);
+    }
+    .pillar:last-child { border-right: none; }
+    .pillar-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--forest-light);
+      color: var(--forest);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      border: 1px solid rgba(18, 53, 36, 0.12);
+    }
+    .pillar-icon.gold {
+      background: var(--gold-soft);
+      color: #9A6B11;
+      border-color: rgba(198, 146, 43, 0.28);
+    }
+    .pillar-icon.ruby {
+      background: var(--ruby-soft);
+      color: var(--ruby);
+      border-color: rgba(158, 42, 43, 0.2);
+    }
+    .pillar-text strong {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--forest);
+      line-height: 1.25;
+    }
+    .pillar-text span {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* ================= SECTION HEADERS & TOOLBAR ================= */
+    .sheet-body {
+      padding: 32px 38px 36px;
+    }
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--line);
+      flex-wrap: wrap;
+    }
+    .section-kicker {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 3px;
+    }
+    .section-head h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.38rem, 2.2vw, 1.85rem);
+      font-weight: 700;
+      color: var(--forest);
+      line-height: 1.2;
+    }
+    .section-note {
+      font-size: 0.82rem;
+      color: var(--muted);
+      max-width: 440px;
+      text-align: right;
+    }
+
+    /* ================= FEATURED VISUAL SHOWCASE ================= */
+    .featured-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 38px;
+    }
+    .feat-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+      box-shadow: var(--shadow-sm);
+    }
+    .feat-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--gold);
+    }
+    .feat-img-wrap {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #ECE6D8;
+    }
+    .feat-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .feat-card:hover .feat-img-wrap img { transform: scale(1.04); }
+    .feat-badges {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.67rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 9px;
+      border-radius: 999px;
+      line-height: 1;
+    }
+    .badge-ocop {
+      background: linear-gradient(135deg, #A92224, #84191B);
+      color: #FFF4D4;
+      box-shadow: 0 2px 8px rgba(132, 25, 27, 0.35);
+    }
+    .badge-gold {
+      background: linear-gradient(135deg, #D9A238, #B57D19);
+      color: #1E1403;
+    }
+    .badge-green {
+      background: var(--forest);
+      color: #EAF7EE;
+    }
+    .badge-soft {
+      background: var(--forest-light);
+      color: var(--forest);
+      border: 1px solid rgba(18, 53, 36, 0.16);
+    }
+    .badge-wait {
+      background: #FFF3DC;
+      color: #8F5A00;
+      border: 1px solid #ECD09A;
+    }
+    .feat-body {
+      padding: 14px 16px 15px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .feat-body h3 {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--forest);
+      margin-bottom: 5px;
+      line-height: 1.3;
+    }
+    .feat-desc {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+      flex: 1;
+      line-height: 1.5;
+    }
+    .feat-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--line);
+    }
+    .feat-price {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--ruby);
+      font-variant-numeric: tabular-nums;
+    }
+    .feat-price small {
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .btn-mini {
+      padding: 5px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: var(--cream);
+      color: var(--forest);
+      font-family: inherit;
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .btn-mini:hover {
+      background: var(--forest);
+      color: #fff;
+      border-color: var(--forest);
+    }
+
+    /* ================= FILTER & SEARCH TOOLBAR ================= */
+    .menu-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      margin-bottom: 22px;
+    }
+    .search-box {
+      position: relative;
+      flex: 1;
+      min-width: 220px;
+      max-width: 360px;
+    }
+    .search-box input {
+      width: 100%;
+      padding: 9px 14px 9px 36px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: var(--cream);
+      font-family: inherit;
+      font-size: 0.85rem;
+      color: var(--ink);
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+    .search-box input:focus { border-color: var(--forest); background: #fff; }
+    .search-box svg {
+      position: absolute;
+      left: 11px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      color: var(--muted);
+    }
+    .filter-chips {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .chip {
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--cream);
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .chip:hover { border-color: var(--forest); color: var(--forest); }
+    .chip.active {
+      background: var(--forest);
+      color: #FFFDF7;
+      border-color: var(--forest);
+    }
+
+    /* ================= 2-COLUMN BROADSHEET MENU GRID ================= */
+    .menu-columns {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+      margin-bottom: 38px;
+    }
+    .menu-col {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      min-width: 0;
+    }
+    .menu-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      min-width: 0;
+    }
+    .table-scroll {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    .menu-card.full-span {
+      grid-column: 1 / -1;
+    }
+    .menu-card-head {
+      background: linear-gradient(90deg, #123524 0%, #1D5037 100%);
+      color: #fff;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 2px solid var(--gold);
+    }
+    .menu-card-head-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .cat-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #E2B454, #BA8420);
+      color: #1A1203;
+      font-weight: 800;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .menu-card-head h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #FFFDF7;
+    }
+    .menu-card-head p {
+      font-size: 0.74rem;
+      color: rgba(255, 245, 220, 0.82);
+      margin-top: 2px;
+    }
+    .vat-pill {
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: #FDE7B2;
+      border: 1px solid rgba(253, 231, 178, 0.45);
+      background: rgba(255, 255, 255, 0.08);
+      padding: 4px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .menu-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .menu-table th {
+      background: #F6F1E4;
+      color: var(--forest);
+      font-size: 0.71rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 9px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+    }
+    .menu-table th.r, .menu-table td.r { text-align: right; }
+    .menu-table th.c, .menu-table td.c { text-align: center; }
+    .menu-table td {
+      padding: 10px 14px;
+      font-size: 0.85rem;
+      border-bottom: 1px solid var(--line-soft);
+      vertical-align: middle;
+    }
+    .menu-table tr:last-child td { border-bottom: none; }
+    .menu-table tbody tr { transition: background 0.15s ease; }
+    .menu-table tbody tr:hover { background: #FDFBF5; }
+    .menu-table tr.is-hidden { display: none; }
+
+    .item-name {
+      font-weight: 600;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .item-sub {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--muted);
+      font-weight: 400;
+      margin-top: 2px;
+    }
+    .price-val {
+      font-weight: 700;
+      color: var(--forest);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .price-val.highlight { color: var(--ruby); }
+    .price-unit {
+      font-size: 0.73rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .price-contact {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #8F5A00;
+      background: var(--gold-soft);
+      border: 1px solid rgba(198, 146, 43, 0.35);
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .btn-add {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      border: 1px solid rgba(18, 53, 36, 0.22);
+      background: var(--forest-light);
+      color: var(--forest);
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.16s ease;
+    }
+    .btn-add:hover {
+      background: var(--forest);
+      color: #fff;
+      transform: scale(1.06);
+    }
+    .subhead-row td {
+      background: #FBF6EA;
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #8B5E0B;
+      padding: 8px 14px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .card-footnote {
+      background: #FAF6EC;
+      padding: 10px 16px;
+      font-size: 0.76rem;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      align-items: center;
+    }
+    .card-footnote strong { color: var(--forest); }
+
+    /* ================= SIGNATURE DISH PHOTO STRIP ================= */
+    .dish-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      padding: 12px 14px 10px;
+      background: #FAF6EC;
+      border-bottom: 1px solid var(--line);
+    }
+    .dish-mini {
+      position: relative;
+      border-radius: 9px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      border: 1px solid #DFD4BC;
+    }
+    .dish-mini img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .dish-mini span {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 14px 6px 5px;
+      background: linear-gradient(transparent, rgba(12, 31, 20, 0.88));
+      color: #FFFDF7;
+      font-size: 0.67rem;
+      font-weight: 700;
+      text-align: center;
+      line-height: 1.2;
+    }
+
+    /* ================= CERTIFICATIONS SHOWCASE ================= */
+    .cert-section {
+      background: linear-gradient(180deg, #FBF8F0 0%, #F4EEE0 100%);
+      border: 1.5px solid #D9C9A3;
+      border-radius: var(--radius-lg);
+      padding: 28px 26px 26px;
+      margin-bottom: 34px;
+      position: relative;
+    }
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .cert-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      display: flex;
+      gap: 13px;
+      align-items: flex-start;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+    .cert-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+    .cert-thumb {
+      width: 78px;
+      height: 100px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1.5px solid #DDD1B5;
+      background: #EAE4D6;
+      flex-shrink: 0;
+      position: relative;
+    }
+    .cert-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .cert-zoom-tag {
+      position: absolute;
+      bottom: 4px;
+      right: 4px;
+      background: rgba(18, 53, 36, 0.85);
+      color: #fff;
+      font-size: 0.6rem;
+      font-weight: 700;
+      padding: 2px 5px;
+      border-radius: 4px;
+    }
+    .cert-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .cert-code {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: var(--ruby);
+      background: var(--ruby-soft);
+      border: 1px solid rgba(158, 42, 43, 0.18);
+      padding: 2px 7px;
+      border-radius: 5px;
+      margin-bottom: 5px;
+    }
+    .cert-code.green {
+      color: var(--forest);
+      background: var(--forest-light);
+      border-color: rgba(18, 53, 36, 0.18);
+    }
+    .cert-info h4 {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--forest);
+      line-height: 1.25;
+      margin-bottom: 4px;
+    }
+    .cert-meta {
+      font-size: 0.74rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .cert-meta strong { color: var(--ink); font-weight: 600; }
+    .cert-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 7px;
+      font-size: 0.73rem;
+      font-weight: 700;
+      color: var(--forest);
+    }
+    .cert-card:hover .cert-action { color: var(--gold); }
+
+    .ocop-trio-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      background: linear-gradient(135deg, #FFFDF7, #FDF3DC);
+      border: 1px solid #E4C98B;
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+    }
+    .ocop-trio-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--ruby);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .ocop-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .ocop-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid #D9B467;
+      background: #fff;
+      color: var(--forest);
+      font-family: inherit;
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .ocop-btn:hover {
+      background: var(--ruby);
+      border-color: var(--ruby);
+      color: #fff;
+    }
+
+    .awards-ribbon {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .award-pill {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 12px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .award-pill:hover {
+      border-color: var(--gold);
+      background: #fff;
+    }
+    .award-pill img {
+      width: 44px;
+      height: 36px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid #DDD1B5;
+      flex-shrink: 0;
+    }
+    .award-pill strong {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--forest);
+      line-height: 1.25;
+    }
+    .award-pill span {
+      display: block;
+      font-size: 0.7rem;
+      color: var(--muted);
+    }
+
+    /* ================= 5-STEP PROCESS ================= */
+    .process-strip {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .step-box {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px 13px;
+      position: relative;
+    }
+    .step-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .step-box strong {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--forest);
+      margin-bottom: 3px;
+    }
+    .step-box p {
+      font-size: 0.74rem;
+      color: var(--muted);
+      line-height: 1.42;
+    }
+
+    /* ================= EXECUTIVE FOOTER ================= */
+    .sheet-footer {
+      background: linear-gradient(135deg, #0E2B1C 0%, #16402B 100%);
+      color: #FFFDF7;
+      padding: 30px 40px;
+      border-top: 3px solid var(--gold);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr 1fr;
+      gap: 26px;
+      align-items: start;
+    }
+    .footer-col h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem;
+      color: var(--gold-bright);
+      margin-bottom: 10px;
+    }
+    .footer-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 0.83rem;
+      color: rgba(255, 252, 244, 0.88);
+    }
+    .footer-list strong { color: #fff; }
+    .footer-list a { color: #FDE7B2; text-decoration: none; font-weight: 600; }
+    .footer-list a:hover { text-decoration: underline; }
+    .shipping-box {
+      background: rgba(226, 180, 84, 0.14);
+      border: 1px solid rgba(226, 180, 84, 0.45);
+      border-radius: 12px;
+      padding: 13px 15px;
+      font-size: 0.8rem;
+      line-height: 1.5;
+      color: #FFF6DE;
+    }
+    .shipping-box strong {
+      color: var(--gold-bright);
+      display: block;
+      font-size: 0.84rem;
+      margin-bottom: 4px;
+    }
+    .footer-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 700;
+      transition: all 0.2s ease;
+    }
+    .btn-cta.gold {
+      background: linear-gradient(135deg, #E2B454, #C18A22);
+      color: #1A1203;
+    }
+    .btn-cta.outline {
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      color: #fff;
+      background: rgba(255, 255, 255, 0.08);
+    }
+    .btn-cta:hover { transform: translateY(-1px); filter: brightness(1.06); }
+    .footer-bottom {
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.75rem;
+      color: rgba(255, 252, 244, 0.7);
+    }
+
+    /* ================= MODALS & QUOTE DRAWER ================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(12, 24, 17, 0.78);
+      backdrop-filter: blur(6px);
+      z-index: 120;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: var(--paper);
+      border-radius: 18px;
+      max-width: 780px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+      border: 1.5px solid var(--gold);
+      position: relative;
+    }
+    .modal-head {
+      background: var(--forest);
+      color: #fff;
+      padding: 16px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 2;
+    }
+    .modal-head h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      color: #FFFDF7;
+    }
+    .modal-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      font-size: 1.2rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-close:hover { background: rgba(255, 255, 255, 0.24); }
+    .modal-body { padding: 22px; }
+    .cert-modal-img {
+      width: 100%;
+      max-height: 58vh;
+      object-fit: contain;
+      border-radius: 10px;
+      background: #EAE4D8;
+      margin-bottom: 14px;
+      border: 1px solid var(--line);
+    }
+    .prod-modal-grid {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+    .prod-modal-grid img {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      object-fit: cover;
+      aspect-ratio: 4/3;
+    }
+    .spec-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 10px;
+      font-size: 0.85rem;
+    }
+    .spec-list li {
+      padding: 8px 11px;
+      background: var(--cream);
+      border-radius: 8px;
+      border-left: 3px solid var(--gold);
+    }
+
+    /* Quick Quote Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(12, 24, 17, 0.56);
+      z-index: 110;
+      display: none;
+      justify-content: flex-end;
+    }
+    .drawer-backdrop.open { display: flex; }
+    .drawer {
+      width: 100%;
+      max-width: 420px;
+      background: var(--paper);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      box-shadow: -12px 0 40px rgba(0, 0, 0, 0.28);
+    }
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 18px;
+    }
+    .drawer-empty {
+      text-align: center;
+      padding: 40px 16px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    .cart-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--line-soft);
+    }
+    .cart-row-info strong {
+      display: block;
+      font-size: 0.86rem;
+      color: var(--ink);
+    }
+    .cart-row-info span {
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+    .qty-ctrl {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--cream);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 3px 6px;
+    }
+    .qty-ctrl button {
+      width: 24px;
+      height: 24px;
+      border: none;
+      background: #fff;
+      border-radius: 6px;
+      font-weight: 700;
+      cursor: pointer;
+      color: var(--forest);
+    }
+    .qty-ctrl span {
+      min-width: 22px;
+      text-align: center;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+    .drawer-foot {
+      padding: 16px 18px 20px;
+      border-top: 1.5px solid var(--line);
+      background: var(--cream);
+    }
+    .total-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 6px;
+    }
+    .total-line strong { font-size: 1.15rem; color: var(--ruby); font-variant-numeric: tabular-nums; }
+    .ship-status {
+      font-size: 0.76rem;
+      padding: 7px 10px;
+      border-radius: 8px;
+      background: var(--forest-light);
+      color: var(--forest);
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+    .drawer-btns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .btn-block {
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--forest);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+    }
+    .btn-block.primary { background: var(--forest); color: #fff; }
+    .btn-block.secondary { background: #fff; color: var(--forest); }
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--forest);
+      color: #FFFDF7;
+      border: 1px solid var(--gold-bright);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 200;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 1040px) {
+      .featured-grid { grid-template-columns: repeat(2, 1fr); }
+      .banquet-grid { grid-template-columns: 1fr; }
+      .cert-grid { grid-template-columns: repeat(2, 1fr); }
+      .menu-columns { grid-template-columns: 1fr; }
+      .process-strip { grid-template-columns: repeat(3, 1fr); }
+      .pillars-strip { grid-template-columns: repeat(2, 1fr); }
+      .pillar { border-bottom: 1px solid var(--line-soft); }
+    }
+    @media (max-width: 760px) {
+      .masthead { padding: 24px 18px 20px; }
+      .masthead-top { grid-template-columns: 1fr; text-align: center; gap: 16px; }
+      .brand-logo-card { margin: 0 auto; }
+      .masthead-seal { margin: 0 auto; width: 104px; height: 104px; padding: 8px; }
+      .masthead-seal .big { font-size: 1.02rem; }
+      .masthead-seal .small { font-size: 0.54rem; }
+      .sheet-body { padding: 20px 14px 24px; }
+      .menu-card-head { padding: 12px 14px; flex-wrap: wrap; }
+      .menu-table th { padding: 8px 6px; font-size: 0.65rem; }
+      .menu-table td { padding: 8px 6px; font-size: 0.77rem; }
+      #ga-vit-tho .menu-table th, #ga-vit-tho .menu-table td { padding: 7px 5px; font-size: 0.73rem; }
+      #ga-vit-tho .price-unit { display: block; font-size: 0.64rem; line-height: 1.1; }
+      .price-unit { font-size: 0.68rem; }
+      .btn-add { width: 25px; height: 25px; font-size: 0.9rem; }
+      .dish-strip { grid-template-columns: repeat(2, 1fr); padding: 10px; }
+      .cert-section { padding: 20px 14px; }
+      .featured-grid, .cert-grid, .awards-ribbon, .footer-grid { grid-template-columns: 1fr; }
+      .process-strip { grid-template-columns: 1fr 1fr; }
+      .pillars-strip { grid-template-columns: 1fr; }
+      .pillar { border-right: none; }
+      .section-note { text-align: left; }
+      .sheet-footer { padding: 24px 18px; }
+      .prod-modal-grid { grid-template-columns: 1fr; }
+      .menu-sheet::before { display: none; }
+      .topbar-brand span { display: none; }
+    }
+
+    /* ================= PRINT / PDF 1-SHEET OPTIMIZATION ================= */
+    @media print {
+      body { background: #fff; }
+      body.view-flip #flipbookView { display: none !important; }
+      body.view-flip #singlePageView { display: block !important; }
+      .topbar, .menu-controls, .btn-add, .btn-mini, .ocop-btn, .footer-cta, .toast, .modal-backdrop, .drawer-backdrop {
+        display: none !important;
+      }
+      .page-wrap { max-width: 100%; margin: 0; padding: 0; }
+      .menu-sheet { box-shadow: none; border-radius: 0; border: 1px solid #C6922B; }
+      .feat-card, .menu-card, .cert-card, .step-box { break-inside: avoid; }
+      * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    }
+  </style>
+</head>
+<body class="view-flip">
+
+  <!-- ================= STICKY UTILITY BAR ================= -->
+  <nav class="topbar" aria-label="Điều hướng nhanh">
+    <div class="topbar-inner">
+      <a href="#top" class="topbar-brand" onclick="goToChapter(0); return false;">
+        <img src="assets/logo.png" alt="Logo Duy Mạnh Foods" />
+      </a>
+      <div class="mode-switch" role="tablist" aria-label="Chuyển nhanh khu vực">
+        <button class="mode-btn active" type="button" id="btnModeFlip" onclick="setViewMode('flip')">📖 Menu Lật</button>
+        <button class="mode-btn" type="button" id="btnModeSingle" onclick="setViewMode('single')">📋 Bảng Món</button>
+      </div>
+      <div class="nav-pills">
+        <a href="#set-tiec-tat-nien" onclick="navJump(1, '#set-tiec-tat-nien'); return false;">Mâm Tất Niên</a>
+        <a href="#mon-nong" onclick="navJump(1, '#mon-nong'); return false;">Món nấu tiệc</a>
+        <a href="#ga-vit-tho" onclick="navJump(2, '#ga-vit-tho'); return false;">Gà Vịt &amp; Bia</a>
+        <a href="#dac-san-che-bien" onclick="navJump(2, '#dac-san-che-bien'); return false;">Quà Biếu Tết</a>
+        <a href="#heo-rung-tuoi" onclick="navJump(3, '#heo-rung-tuoi'); return false;">Thịt tươi sống</a>
+        <a href="#chung-nhan" onclick="navJump(4, '#chung-nhan'); return false;">Chứng nhận</a>
+      </div>
+      <div class="topbar-actions">
+        <button class="btn-top" type="button" onclick="window.print()" title="In hoặc lưu PDF 1 trang">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          In / PDF
+        </button>
+        <button class="btn-top gold" type="button" id="openDrawerBtn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          Đặt tiệc <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= 3D INTERACTIVE FLIPBOOK MENU (DEFAULT FIRST VIEW) ================= -->
+  <section class="flip-stage-wrap" id="flipbookView" aria-label="Menu lật trang 3D nhận nấu tiệc cuối năm Duy Mạnh Foods">
+    <div class="flip-chapter-bar" id="chapterBar">
+      <button class="chap-btn active" type="button" data-spread="0" onclick="goToSpread(0)">Bìa Tiệc Cuối Năm</button>
+      <button class="chap-btn" type="button" data-spread="1" onclick="goToSpread(1)">1. Set Mâm Tiệc &amp; Món Heo Rừng</button>
+      <button class="chap-btn" type="button" data-spread="2" onclick="goToSpread(2)">2. Tiệc Gà Vịt, Bia &amp; Quà Tết</button>
+      <button class="chap-btn" type="button" data-spread="3" onclick="goToSpread(3)">3. Nguyên Liệu Tươi Sống</button>
+      <button class="chap-btn" type="button" data-spread="4" onclick="goToSpread(4)">4. Chứng Nhận &amp; Đặt Lịch Tiệc</button>
+      <button class="chap-btn" type="button" data-spread="5" onclick="goToSpread(5)">Bìa Sau</button>
+    </div>
+
+    <div class="book-arena">
+      <button class="flip-arrow" type="button" id="prevSpreadBtn" onclick="prevSpread()" aria-label="Trang trước" title="Trang trước (←)">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+
+      <div class="book-viewport">
+        <div class="book state-cover" id="flipBook">
+          <!-- Populated dynamically from the single source of truth data -->
+        </div>
+      </div>
+
+      <button class="flip-arrow" type="button" id="nextSpreadBtn" onclick="nextSpread()" aria-label="Trang sau" title="Trang sau (→)">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+
+    <div class="flip-bottom-bar">
+      <span class="flip-page-indicator" id="spreadIndicator">Bìa Trước · Nhấn để mở thực đơn</span>
+      <span class="flip-hint">Mẹo: Nhấn trực tiếp vào trang trái/phải, dùng phím ← → hoặc vuốt để lật · Bấm <strong>+</strong> để đặt món không bị lật trang</span>
+    </div>
+
+    <!-- Mobile Single-Page Flip Book -->
+    <div class="mobile-flip-wrap" id="mobileFlipWrap">
+      <div class="mobile-flip-card" id="mobileFlipCard"></div>
+      <div class="mobile-flip-nav">
+        <button type="button" id="mobPrevBtn" onclick="stepMobilePage(-1)">← Trang trước</button>
+        <span style="font-size:0.78rem;font-weight:700;color:var(--forest);" id="mobPageLabel">Trang 1 / 10</span>
+        <button type="button" id="mobNextBtn" onclick="stepMobilePage(1)">Trang sau →</button>
+      </div>
+    </div>
+
+    <a href="#singlePageView" class="scroll-down-cta" onclick="setViewMode('single'); return false;">
+      ↓ Xem đầy đủ Set Tiệc, Bảng Món &amp; Chứng Nhận bên dưới
+    </a>
+  </section>
+
+  <!-- ================= SINGLE-PAGE DIGITAL MENU SHEET ================= -->
+  <main class="page-wrap" id="singlePageView">
+    <article class="menu-sheet">
+
+      <!-- 1. EXECUTIVE MASTHEAD -->
+      <header class="masthead">
+        <div class="masthead-top">
+          <div class="brand-logo-card">
+            <img src="assets/logo.png" alt="Duy Mạnh Foods — Thịt heo rừng Đà Nẵng" />
+          </div>
+          <div class="masthead-title">
+            <div class="festive-ribbon">✦ DỊCH VỤ NHẬN NẤU TIỆC CUỐI NĂM · TẤT NIÊN 2026 ✦</div>
+            <div class="company-kicker">Công ty Cổ phần Sản xuất – Thương mại Duy Mạnh</div>
+            <h1>MENU NHẬN NẤU TIỆC CUỐI NĂM &amp; ĐẶC SẢN SẠCH</h1>
+            <p class="masthead-tagline">“Tiệc Tất Niên Công Ty · Liên Hoan Gia Đình · Giao Nóng Tận Nơi Đà Nẵng · Xuất Hóa Đơn VAT Đầy Đủ”</p>
+          </div>
+          <div class="masthead-seal" aria-label="Chứng nhận OCOP 4 Sao đầu tiên tại Đà Nẵng & ISO 22000">
+            <div class="stars">★ ★ ★ ★</div>
+            <div class="big">OCOP 4★</div>
+            <div class="small">Đầu tiên Đà Nẵng<br />ISO 22000 · HACCP</div>
+          </div>
+        </div>
+
+        <div class="masthead-meta">
+          <div class="meta-group">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Thửa đất 47, tờ bản đồ 20, Tổ dân phố Đại La, P. Hòa Khánh, TP. Đà Nẵng
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="8" x2="17" y2="8"/><line x1="7" y1="12" x2="14" y2="12"/></svg>
+              MST: <strong>0402243789</strong>
+            </span>
+          </div>
+          <div class="meta-group">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Hotline / Zalo: <a href="tel:0934486779">0934 486 779</a>
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              07:00 – 22:00 (Tất cả các ngày)
+            </span>
+          </div>
+        </div>
+      </header>
+
+      <!-- 2. FOUR CORE TRUST PILLARS -->
+      <section class="pillars-strip" aria-label="Cam kết chất lượng">
+        <div class="pillar">
+          <div class="pillar-icon ruby" aria-label="OCOP 4 Sao">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M7.5 3.5l1.15 2.4 2.65.35-1.95 1.85.5 2.65L7.5 9.45 5.15 10.75l.5-2.65L3.7 6.25l2.65-.35L7.5 3.5z"/>
+              <path d="M16.5 3.5l1.15 2.4 2.65.35-1.95 1.85.5 2.65-2.35-1.3-2.35 1.3.5-2.65-1.95-1.85 2.65-.35 1.15-2.4z"/>
+              <path d="M7.5 13l1.15 2.4 2.65.35-1.95 1.85.5 2.65L7.5 18.95 5.15 20.25l.5-2.65-1.95-1.85 2.65-.35L7.5 13z"/>
+              <path d="M16.5 13l1.15 2.4 2.65.35-1.95 1.85.5 2.65-2.35-1.3-2.35 1.3.5-2.65-1.95-1.85 2.65-.35 1.15-2.4z"/>
+            </svg>
+          </div>
+          <div class="pillar-text">
+            <strong>OCOP 4 Sao Thịt Tươi</strong>
+            <span>Sản phẩm đầu tiên tại TP. Đà Nẵng</span>
+          </div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <div class="pillar-text">
+            <strong>ISO 22000 · HACCP · VSATTP</strong>
+            <span>Nhà máy sơ chế kiểm soát chuẩn quốc tế</span>
+          </div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          </div>
+          <div class="pillar-text">
+            <strong>VietGAHP &amp; Chip RFID</strong>
+            <span>Truy xuất nguồn gốc minh bạch 100%</span>
+          </div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon gold">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="1" y="3" width="15" height="13" rx="2"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+          <div class="pillar-text">
+            <strong>Giá Đã Gồm Thuế VAT</strong>
+            <span>Free ship Đà Nẵng (≤15km) đơn ≥ 5 triệu</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- MAIN BODY -->
+      <div class="sheet-body">
+
+        <!-- 2B. YEAR-END PARTY BANQUET SETS -->
+        <section id="set-tiec-tat-nien">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Tiệc Tất Niên Công Ty · Tiệc Liên Hoan Gia Đình · Giao Nóng Tận Nơi</div>
+              <h2>Set Mâm Tiệc Cuối Năm Trọn Gói (Từ 1 Mâm Đến Đại Tiệc)</h2>
+            </div>
+            <p class="section-note">Nhận nấu nóng chuẩn VSATTP &amp; ISO 22000 · Tùy biến món theo ngân sách · <strong>Báo giá trọn gói trong 15 phút &amp; xuất VAT đầy đủ.</strong></p>
+          </div>
+          <div class="banquet-grid" id="banquetGrid"></div>
+        </section>
+
+        <!-- 3. FEATURED VISUAL SHOWCASE (ALL PRODUCTS FROM WEBSITE /SAN-PHAM/) -->
+        <section id="san-pham-web">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Tinh hoa đặc sản từ trang trại Hòa Khánh – Đà Nẵng</div>
+              <h2>Sản Phẩm Chủ Lực Trên Website Duy Mạnh</h2>
+            </div>
+            <p class="section-note">Hình ảnh thực tế sản phẩm từ thucphamsachduymanh.com · Bấm <strong>Xem chi tiết</strong> để xem thành phần, bảo quản &amp; gợi ý chế biến.</p>
+          </div>
+
+          <div class="featured-grid" id="featuredGrid">
+            <!-- Populated cleanly via JS from verified website data -->
+          </div>
+        </section>
+
+        <!-- 4. COMPLETE 1-PAGE DIGITAL MENU & PRICE SHEET -->
+        <section id="bang-gia">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Thực đơn đầy đủ · Phục vụ gia đình &amp; đối tác F&amp;B</div>
+              <h2>Bảng Menu &amp; Báo Giá Chi Tiết (Đã Gồm VAT)</h2>
+            </div>
+            <p class="section-note">Bấm dấu <strong>+</strong> bên phải mỗi món để tạo phiếu đặt hàng / dự toán nhanh và gửi trực tiếp qua Zalo.</p>
+          </div>
+
+          <!-- Search & Filter Bar -->
+          <div class="menu-controls">
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input type="text" id="menuSearch" placeholder="Tìm nhanh món: xào lăn, giả cầy, cháo lòng thả, nướng riềng mẻ, khoai môn, cà ri, giò thủ..." />
+            </div>
+            <div class="filter-chips" id="filterChips">
+              <button class="chip active" data-filter="all" type="button">Tất cả món</button>
+              <button class="chip" data-filter="ocop" type="button">★ Chuẩn OCOP 4★ &amp; 3★</button>
+              <button class="chip" data-filter="ready" type="button">Có sẵn / Chế biến sẵn</button>
+              <button class="chip" data-filter="fresh" type="button">Thịt tươi sống</button>
+            </div>
+          </div>
+
+          <!-- Two-Column Broadsheet Menu Grid -->
+          <div class="menu-columns">
+
+            <!-- LEFT COLUMN -->
+            <div class="menu-col">
+
+              <!-- GROUP 01: HEO RỪNG THẢ RÔNG TƯƠI SỐNG -->
+              <div class="menu-card" id="heo-rung-tuoi">
+                <div class="menu-card-head">
+                  <div class="menu-card-head-left">
+                    <div class="cat-num">01</div>
+                    <div>
+                      <h3>Thịt Heo Rừng Thả Rông Tươi Sống</h3>
+                      <p>OCOP 4 Sao đầu tiên tại Đà Nẵng · Gắn chip RFID · Nuôi thả tự nhiên</p>
+                    </div>
+                  </div>
+                  <span class="vat-pill">Đã gồm VAT</span>
+                </div>
+                <div class="table-scroll">
+                <table class="menu-table">
+                  <thead>
+                    <tr>
+                      <th>Sản phẩm</th>
+                      <th class="r">Đơn giá / kg</th>
+                      <th class="c" style="width:46px;">Chọn</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbl-heorung"></tbody>
+                </table>
+                </div>
+                <div class="card-footnote">
+                  <span><strong>Tiêu chuẩn:</strong> Thịt heo rừng tươi đạt chuẩn <strong>OCOP 4 Sao đầu tiên tại Đà Nẵng</strong> · Gắn chip RFID truy xuất nguồn gốc · Nuôi thả tự nhiên VietGAHP.</span>
+                </div>
+              </div>
+
+              <!-- GROUP 03: MÓN NGON CHẾ BIẾN SẴN TỪ HEO RỪNG -->
+              <div class="menu-card" id="mon-nong">
+                <div class="menu-card-head">
+                  <div class="menu-card-head-left">
+                    <div class="cat-num">03</div>
+                    <div>
+                      <h3>Thực Đơn Món Ngon Từ Thịt Heo Rừng</h3>
+                      <p>Đặc sản bếp Duy Mạnh · Đặt tiệc · Giao nóng tận nơi</p>
+                    </div>
+                  </div>
+                  <span class="vat-pill">Bếp Duy Mạnh</span>
+                </div>
+                <div class="dish-strip" aria-label="Hình ảnh món ngon từ thịt heo rừng">
+                  <div class="dish-mini">
+                    <img src="assets/dish-xao-lan.jpg" alt="Thịt heo rừng xào lăn" loading="lazy" />
+                    <span>Heo rừng xào lăn</span>
+                  </div>
+                  <div class="dish-mini">
+                    <img src="assets/dish-gia-cay.jpg" alt="Thịt heo rừng giả cầy" loading="lazy" />
+                    <span>Heo rừng giả cầy</span>
+                  </div>
+                  <div class="dish-mini">
+                    <img src="assets/dish-nuong.png" alt="Thịt heo rừng nướng riềng mẻ" loading="lazy" />
+                    <span>Nướng riềng mẻ</span>
+                  </div>
+                  <div class="dish-mini">
+                    <img src="assets/dish-hap.jpg" alt="Thịt heo rừng hấp sả gừng" loading="lazy" />
+                    <span>Hấp sả gừng</span>
+                  </div>
+                </div>
+                <div class="table-scroll">
+                <table class="menu-table">
+                  <thead>
+                    <tr>
+                      <th>Món ăn</th>
+                      <th class="r">Đơn giá</th>
+                      <th class="c" style="width:46px;">Chọn</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbl-monnong"></tbody>
+                </table>
+                </div>
+                <div class="card-footnote">
+                  <span><strong>Lưu ý:</strong> Các món nấu đặc sản (giả cầy, hấp sả gừng, xào lăn, nấu khoai môn, cà ri, cháo lòng thả, nướng riềng mẻ...) vui lòng đặt trước 1–2 tiếng. <strong>Nhận chế biến theo yêu cầu thực đơn tiệc gia đình &amp; doanh nghiệp!</strong></span>
+                </div>
+              </div>
+
+              <!-- GROUP 06: ĐỒ UỐNG -->
+              <div class="menu-card" id="do-uong">
+                <div class="menu-card-head">
+                  <div class="menu-card-head-left">
+                    <div class="cat-num">06</div>
+                    <div>
+                      <h3>Đồ Uống Phục Vụ Tiệc</h3>
+                      <p>Phục vụ kèm món nóng &amp; đặt bàn</p>
+                    </div>
+                  </div>
+                  <span class="vat-pill">Có sẵn</span>
+                </div>
+                <div class="table-scroll">
+                <table class="menu-table">
+                  <thead>
+                    <tr>
+                      <th>Loại đồ uống</th>
+                      <th class="r">Đơn giá</th>
+                      <th class="c" style="width:46px;">Chọn</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbl-douong"></tbody>
+                </table>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="menu-col">
+
+              <!-- GROUP 02: ĐẶC SẢN CHẾ BIẾN & QUÀ BIẾU LUXURY -->
+              <div class="menu-card" id="dac-san-che-bien">
+                <div class="menu-card-head">
+                  <div class="menu-card-head-left">
+                    <div class="cat-num">02</div>
+                    <div>
+                      <h3>Đặc Sản Chế Biến &amp; Quà Biếu Heo Rừng</h3>
+                      <p>Sản xuất đạt chuẩn ISO 22000:2018 · HACCP · OCOP 3 Sao</p>
+                    </div>
+                  </div>
+                  <span class="vat-pill">Đặc sản nổi bật</span>
+                </div>
+                <div class="table-scroll">
+                <table class="menu-table">
+                  <thead>
+                    <tr>
+                      <th>Sản phẩm đặc sản</th>
+                      <th class="r">Đơn giá</th>
+                      <th class="c" style="width:46px;">Chọn</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbl-dacsan"></tbody>
+                </table>
+                </div>
+                <div class="card-footnote">
+                  <span><strong>Quà biếu đối tác:</strong> Đùi Heo Rừng Luxury đóng hộp cao cấp sang trọng, thích hợp biếu tặng &amp; lễ Tết.</span>
+                </div>
+              </div>
+
+              <!-- GROUP 04: BÊ CỎ TƯƠI & DÊ NÚI MÓC HÀM -->
+              <div class="menu-card" id="be-de">
+                <div class="menu-card-head">
+                  <div class="menu-card-head-left">
+                    <div class="cat-num">04</div>
+                    <div>
+                      <h3>Thịt Bê Cỏ Tươi &amp; Dê Núi Móc Hàm</h3>
+                      <p>Chăn nuôi đạt chuẩn VietGAHP · Sơ chế sạch trong ngày</p>
+                    </div>
+                  </div>
+                  <span class="vat-pill">Đã gồm VAT</span>
+                </div>
+                <div class="table-scroll">
+                <table class="menu-table">
+                  <thead>
+                    <tr>
+                      <th>Sản phẩm</th>
+                      <th class="r">Đơn giá / kg</th>
+                      <th class="c" style="width:46px;">Chọn</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbl-bede"></tbody>
+                </table>
+                </div>
+                <div class="card-footnote">
+                  <span><strong>Dê nguyên con:</strong> Linh hoạt 2 quy cách — Làm sạch không bao gồm đầu (800.000đ/kg) hoặc gồm cả đầu (750.000đ/kg).</span>
+                </div>
+              </div>
+
+              <!-- GROUP 05: GÀ, VỊT, THỎ THẢ VƯỜN -->
+              <div class="menu-card" id="ga-vit-tho">
+                <div class="menu-card-head">
+                  <div class="menu-card-head-left">
+                    <div class="cat-num">05</div>
+                    <div>
+                      <h3>Gà, Vịt, Thỏ Thả Vườn &amp; Món Chế Biến</h3>
+                      <p>Chăn nuôi tự nhiên · Tươi sạch mỗi ngày · Món nóng tặng kèm miến</p>
+                    </div>
+                  </div>
+                  <span class="vat-pill">Đã gồm VAT</span>
+                </div>
+                <div class="table-scroll">
+                <table class="menu-table">
+                  <thead>
+                    <tr>
+                      <th>Sản phẩm</th>
+                      <th class="r">Móc hàm / Phần</th>
+                      <th class="r">Có nội tạng</th>
+                      <th class="c" style="width:44px;">Chọn</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbl-gavit"></tbody>
+                </table>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. OFFICIAL CERTIFICATIONS & QUALITY PROOF SECTION -->
+        <section class="cert-section" id="chung-nhan">
+          <div class="section-head" style="margin-bottom: 16px;">
+            <div>
+              <div class="section-kicker">Pháp lý minh bạch · Kiểm định đầy đủ</div>
+              <h2>Hệ Thống Chứng Nhận Chất Lượng &amp; An Toàn Thực Phẩm</h2>
+            </div>
+            <p class="section-note">100% chứng nhận có mã số, đơn vị cấp &amp; hiệu lực rõ ràng · Bấm vào từng thẻ để <strong>phóng to xem bản scan gốc</strong>.</p>
+          </div>
+
+          <!-- Quick switcher for OCOP 4-Star & 3-Star certificates -->
+          <div class="ocop-trio-bar">
+            <div class="ocop-trio-title">
+              <span>★★★★</span>
+              <span>THỊT HEO RỪNG TƯƠI ĐẠT CHỨNG NHẬN OCOP 4 SAO ĐẦU TIÊN TẠI ĐÀ NẴNG · CÙNG 2 SẢN PHẨM OCOP 3 SAO (GÁC BẾP &amp; GIÒ THỦ)</span>
+            </div>
+            <div class="ocop-links">
+              <button class="ocop-btn" type="button" onclick="openCertModal('ocop-tuoisong')">Thịt heo rừng tươi (OCOP 4★)</button>
+              <button class="ocop-btn" type="button" onclick="openCertModal('ocop-gacbep')">Heo rừng gác bếp (OCOP 3★)</button>
+              <button class="ocop-btn" type="button" onclick="openCertModal('ocop-giothu')">Giò thủ (OCOP 3★)</button>
+            </div>
+          </div>
+
+          <!-- 6 Core Food Safety & Quality Certifications -->
+          <div class="cert-grid" id="certGrid"></div>
+
+          <!-- Prestige Awards & Memberships Ribbon -->
+          <div class="awards-ribbon" id="awardsRibbon"></div>
+        </section>
+
+        <!-- 6. 5-STEP FARM TO TABLE PROCESS -->
+        <section aria-label="Quy trình cung ứng khép kín">
+          <div class="section-head" style="margin-bottom: 16px;">
+            <div>
+              <div class="section-kicker">Chuỗi giá trị khép kín từ trang trại đến bàn ăn</div>
+              <h2>Quy Trình Kiểm Soát Chất Lượng 5 Bước</h2>
+            </div>
+            <p class="section-note">500+ đối tác F&amp;B tin tưởng · 20+ tấn/tháng · Hỗ trợ báo giá sỉ trong 15 phút.</p>
+          </div>
+          <div class="process-strip">
+            <div class="step-box">
+              <div class="step-num">01</div>
+              <strong>Chăn Nuôi Thả Rông</strong>
+              <p>Trang trại VietGAHP tại Hòa Khánh – Đà Nẵng, vật nuôi vận động tự nhiên, thức ăn sạch.</p>
+            </div>
+            <div class="step-box">
+              <div class="step-num">02</div>
+              <strong>Kiểm Dịch &amp; Chip RFID</strong>
+              <p>Kiểm tra sức khỏe định kỳ, gắn chip RFID truy xuất nguồn gốc minh bạch 100%.</p>
+            </div>
+            <div class="step-box">
+              <div class="step-num">03</div>
+              <strong>Sơ Chế Chuẩn Quốc Tế</strong>
+              <p>Nhà máy vận hành đạt ISO 22000:2018, HACCP (TCVN 5603:2023) và VSATTP Đà Nẵng.</p>
+            </div>
+            <div class="step-box">
+              <div class="step-num">04</div>
+              <strong>Hút Chân Không 0–4°C</strong>
+              <p>Đóng gói hút chân không, bảo quản lạnh hiện đại giữ trọn độ tươi ngọt tự nhiên.</p>
+            </div>
+            <div class="step-box">
+              <div class="step-num">05</div>
+              <strong>Giao Nhanh Đúng Hẹn</strong>
+              <p>Phục vụ tận nơi Đà Nẵng &amp; các tỉnh miền Trung cho gia đình, nhà hàng, resort, đại lý.</p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- 7. EXECUTIVE FOOTER -->
+      <footer class="sheet-footer">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4>CÔNG TY CỔ PHẦN SẢN XUẤT – THƯƠNG MẠI DUY MẠNH</h4>
+            <ul class="footer-list">
+              <li><strong>Địa chỉ:</strong> Thửa đất số 47, tờ bản đồ số 20, Tổ dân phố Đại La, Phường Hòa Khánh, TP. Đà Nẵng, Việt Nam</li>
+              <li><strong>Mã số thuế:</strong> 0402243789 · <strong>Giờ phục vụ:</strong> 07:00 – 22:00 hằng ngày</li>
+              <li><strong>Website:</strong> <a href="https://thucphamsachduymanh.com/" target="_blank" rel="noopener">thucphamsachduymanh.com</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>LIÊN HỆ ĐẶT HÀNG &amp; BÁO GIÁ SỈ B2B</h4>
+            <ul class="footer-list">
+              <li><strong>Hotline / Zalo chính:</strong> <a href="tel:0934486779">0934 486 779</a></li>
+              <li><strong>Hotline CSKH:</strong> <a href="tel:0904398779">0904 398 779</a></li>
+              <li><strong>Email:</strong> <a href="mailto:cskh@thucphamsachduymanh.com">cskh@thucphamsachduymanh.com</a></li>
+              <li><strong>Phân phối:</strong> Hộ gia đình, Nhà hàng, Khách sạn, Resort, Đại lý toàn quốc</li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>CHÍNH SÁCH GIÁ &amp; VẬN CHUYỂN</h4>
+            <div class="shipping-box">
+              <strong>MIỄN PHÍ VẬN CHUYỂN HÓA ĐƠN TỪ 5.000.000đ</strong>
+              Áp dụng nội thành Đà Nẵng trong bán kính 15km trở lại. Tất cả đơn giá đã bao gồm thuế VAT, xuất hóa đơn đầy đủ, không phát sinh chi phí.
+            </div>
+            <div class="footer-cta">
+              <a class="btn-cta gold" href="https://zalo.me/0934486779" target="_blank" rel="noopener">Chat Zalo Đặt Hàng</a>
+              <a class="btn-cta outline" href="tel:0934486779">Gọi 0934 486 779</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 Công ty Cổ phần Sản xuất – Thương mại Duy Mạnh (Duy Mạnh Foods). Rất hân hạnh được phục vụ Quý khách!</span>
+          <span>Menu số 1 trang · Dữ liệu sản phẩm &amp; chứng nhận đồng bộ từ thucphamsachduymanh.com</span>
+        </div>
+      </footer>
+
+    </article>
+  </main>
+
+  <!-- ================= CERTIFICATE LIGHTBOX MODAL ================= -->
+  <div class="modal-backdrop" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="certModalTitle">Chi tiết chứng nhận</h3>
+        <button class="modal-close" type="button" onclick="closeModal('certModal')" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="modal-body" id="certModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ================= PRODUCT DETAIL MODAL ================= -->
+  <div class="modal-backdrop" id="prodModal" role="dialog" aria-modal="true" aria-labelledby="prodModalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="prodModalTitle">Thông tin sản phẩm</h3>
+        <button class="modal-close" type="button" onclick="closeModal('prodModal')" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="modal-body" id="prodModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ================= QUICK ORDER / QUOTE DRAWER ================= -->
+  <div class="drawer-backdrop" id="quoteDrawer" role="dialog" aria-modal="true" aria-label="Phiếu đặt tiệc & dự toán">
+    <div class="drawer">
+      <div class="modal-head">
+        <h3>Phiếu Đặt Tiệc Cuối Năm / Dự Toán</h3>
+        <button class="modal-close" type="button" id="closeDrawerBtn" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="drawer-booking-box">
+        <div>
+          <label for="partyDateInput">Ngày &amp; giờ đãi tiệc</label>
+          <input type="text" id="partyDateInput" placeholder="VD: 28/12 - 18h00" />
+        </div>
+        <div>
+          <label for="partyLocInput">Số bàn / Địa điểm</label>
+          <input type="text" id="partyLocInput" placeholder="VD: 5 mâm - Hải Châu, ĐN" />
+        </div>
+      </div>
+      <div class="drawer-body" id="cartList"></div>
+      <div class="drawer-foot">
+        <div class="total-line">
+          <span style="font-size:0.86rem;font-weight:600;color:var(--muted);">Tạm tính (Đã gồm VAT):</span>
+          <strong id="cartTotal">0đ</strong>
+        </div>
+        <div class="ship-status" id="shipStatus">Chọn mâm tiệc hoặc món lẻ để nhận báo giá trong 15 phút.</div>
+        <div class="drawer-btns">
+          <button class="btn-block secondary" type="button" id="copyOrderBtn">Sao chép phiếu tiệc</button>
+          <a class="btn-block primary" href="https://zalo.me/0934486779" target="_blank" rel="noopener" id="zaloOrderBtn">Gửi Zalo Đặt Tiệc</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Đã thêm vào phiếu đặt hàng</div>
+
+  <script>
+    // ================= 0. YEAR-END PARTY BANQUET SETS (TIỆC TẤT NIÊN) =================
+    const BANQUET_SETS = [
+      {
+        id: 'set-doan-vien',
+        kicker: 'SET 01 · TIỆC GIA ĐÌNH / NHÓM NHỎ',
+        name: 'Mâm Tất Niên Đoàn Viên',
+        guests: '6 – 8 Khách · 6 Món Tinh Tuyển',
+        unit: 'mâm',
+        price: 0,
+        featured: false,
+        dishes: [
+          '<strong>Khai vị:</strong> Gỏi heo rừng hoa chuối &amp; Giò thủ heo rừng (OCOP 3★)',
+          '<strong>Món nướng:</strong> Thịt heo rừng nướng riềng mẻ (lớp bì vàng giòn)',
+          '<strong>Món xào:</strong> Thịt heo rừng xào lăn nước cốt dừa (kèm bánh mì)',
+          '<strong>Món hấp:</strong> Thịt heo rừng hấp sả gừng (chấm chao / muối tiêu chanh)',
+          '<strong>Món chính:</strong> Thịt heo rừng giả cầy (kèm bún) <em>hoặc</em> Cháo lòng thả heo rừng',
+          '<strong>Tùy chọn thêm:</strong> Bia / nước ngọt &amp; tráng miệng theo nhu cầu'
+        ],
+        shortDishes: 'Gỏi hoa chuối · Giò thủ OCOP 3★ · Heo rừng nướng riềng mẻ · Xào lăn (bánh mì) · Hấp sả gừng · Giả cầy (bún) hoặc Cháo lòng thả heo rừng'
+      },
+      {
+        id: 'set-phu-quy',
+        kicker: 'SET 02 · BÁN CHẠY NHẤT MÙA TẤT NIÊN',
+        name: 'Mâm Tất Niên Phú Quý',
+        guests: '8 – 10 Khách · 7 Món Cao Cấp',
+        unit: 'mâm',
+        price: 0,
+        featured: true,
+        dishes: [
+          '<strong>Khai vị bộ đôi:</strong> Gỏi heo rừng hoa chuối · Dồi heo rừng &amp; Giò thủ OCOP 3★',
+          '<strong>Món nướng:</strong> Thịt heo rừng nướng riềng mẻ &amp; Xiên heo rừng nướng',
+          '<strong>Món xào:</strong> Thịt heo rừng xào lăn sả ớt (kèm bánh mì)',
+          '<strong>Món hấp:</strong> Thịt heo rừng hấp sả gừng <em>hoặc</em> Gà H’Mông hấp',
+          '<strong>Món hầm đặc sắc:</strong> Thịt heo rừng nấu khoai môn <em>hoặc</em> Nấu cà ri (bánh mì)',
+          '<strong>Món kết ấm bụng:</strong> Cháo lòng thả heo rừng thơm ngọt',
+          '<strong>Quyền lợi:</strong> Giao nóng tận nơi · Xuất hóa đơn VAT đầy đủ'
+        ],
+        shortDishes: 'Gỏi hoa chuối + Dồi &amp; Giò thủ OCOP 3★ · Nướng riềng mẻ &amp; Xiên nướng · Xào lăn · Hấp sả gừng / Gà H’Mông · Nấu khoai môn hoặc Cà ri · Cháo lòng thả heo rừng'
+      },
+      {
+        id: 'set-doanh-nghiep',
+        kicker: 'SET 03 · CÔNG TY / CƠ QUAN / HỘI NGHỊ',
+        name: 'Đại Tiệc Doanh Nghiệp VIP',
+        guests: 'Từ 3 Mâm (30 – 300+ Khách)',
+        unit: 'gói tiệc',
+        price: 0,
+        featured: false,
+        dishes: [
+          '<strong>Tùy chọn đặc biệt:</strong> Heo rừng nguyên con quay / chế biến đủ 5–7 món nóng hổi',
+          '<strong>Thực đơn đa dạng:</strong> Kết hợp Heo rừng (Xào lăn, Giả cầy, Nướng riềng mẻ, Khoai môn, Cà ri, Cháo lòng thả) cùng Gà ta nướng, Vịt cỏ hấp, Dê núi, Bê cỏ',
+          '<strong>Quà biếu đối tác:</strong> Tặng kèm ưu đãi khi đặt hộp quà Đùi Heo Rừng Luxury &amp; Gác bếp OCOP 3★',
+          '<strong>Pháp lý chuẩn B2B:</strong> Cung cấp đầy đủ hồ sơ VSATTP, ISO 22000, HACCP &amp; xuất VAT',
+          '<strong>Dịch vụ trọn gói:</strong> Free ship nội thành Đà Nẵng ≤15km (đơn ≥5Tr) · Báo giá trong 15 phút'
+        ],
+        shortDishes: 'Heo rừng nguyên con chế biến 5–7 món + tùy chọn Gà ta nướng / Vịt cỏ hấp / Dê núi · Đủ hồ sơ VSATTP, ISO 22000 &amp; xuất VAT · Free ship Đà Nẵng ≤15km (≥5Tr)'
+      }
+    ];
+
+    // ================= 1. FEATURED PRODUCTS FROM WEBSITE (/san-pham/) =================
+    const FEATURED_PRODUCTS = [
+      {
+        id: 'heo-rung-tuoi',
+        name: 'Thịt Heo Rừng Lai Tươi Sống',
+        img: 'assets/prod-heo-rung-tuoi.jpg',
+        badges: [{ text: '★★★★ OCOP 4 Sao · Đầu tiên ĐN', cls: 'badge-ocop' }, { text: 'Chip RFID', cls: 'badge-green' }],
+        priceText: '224.000đ – 720.000đ',
+        unitText: '/kg (gồm VAT)',
+        short: 'Sản phẩm thịt tươi đầu tiên tại Đà Nẵng đạt chứng nhận OCOP 4 Sao. Nuôi thả rông chuẩn VietGAHP, bì dày giòn, thịt săn ngọt ít mỡ.',
+        url: 'https://thucphamsachduymanh.com/san-pham/thitheorunglaituoisong/',
+        specs: [
+          '<strong>Chứng nhận nổi bật:</strong> <strong>OCOP 4 Sao cho thịt tươi — đầu tiên tại TP. Đà Nẵng</strong>, kết hợp chuẩn VietGAHP, ISO 22000:2018 &amp; gắn chip RFID truy xuất nguồn gốc.',
+          '<strong>Đa dạng phần thịt:</strong> Nguyên con F1/F2, móc hàm, ba chỉ, mông vai, sườn non, giò, xương, lòng nguyên bộ.',
+          '<strong>Gợi ý món ngon:</strong> Nướng mọi/muối ớt/sa tế, xào lăn nước cốt dừa, hấp sả tía tô, giả cầy riềng mẻ.',
+          '<strong>Bảo quản:</strong> Đóng gói hút chân không, bảo quản mát 0–4°C hoặc cấp đông chuẩn nhà máy.'
+        ]
+      },
+      {
+        id: 'dui-heo-luxury',
+        name: 'Đùi Heo Rừng Luxury (Hộp Quà)',
+        img: 'assets/prod-dui-luxury.png',
+        badges: [{ text: 'Quà Biếu Cao Cấp', cls: 'badge-gold' }, { text: 'Có sẵn', cls: 'badge-green' }],
+        priceText: '2.000.000đ',
+        unitText: '/cái',
+        short: 'Đùi heo rừng nguyên tảng chế biến tinh tuyển, hộp quà sang trọng đẳng cấp dành riêng biếu đối tác & lễ Tết.',
+        url: 'https://thucphamsachduymanh.com/san-pham/',
+        specs: [
+          '<strong>Quy cách:</strong> Nguyên tảng đùi heo rừng lai thả rông, hút chân không kèm hộp quà cứng cao cấp.',
+          '<strong>Tình trạng:</strong> Có sẵn tại Duy Mạnh Foods, hỗ trợ giao nhanh & xuất hóa đơn VAT cho doanh nghiệp.',
+          '<strong>Phù hợp:</strong> Quà biếu doanh nghiệp, đối tác VIP, tiệc gia đình & dịp lễ Tết.'
+        ]
+      },
+      {
+        id: 'heo-gac-bep',
+        name: 'Thịt Heo Rừng Lai Gác Bếp',
+        img: 'assets/prod-gac-bep.jpg',
+        badges: [{ text: '★ OCOP 3 Sao', cls: 'badge-ocop' }, { text: 'Có sẵn', cls: 'badge-green' }],
+        priceText: '1.950.000đ',
+        unitText: '/kg (gồm VAT)',
+        short: 'Đặc sản đạt chứng nhận OCOP 3 Sao 2025. Thớ thịt săn thơm mùi khói tự nhiên, đậm vị gia vị núi rừng.',
+        url: 'https://thucphamsachduymanh.com/san-pham/thitheorunggacbep/',
+        specs: [
+          '<strong>Chứng nhận:</strong> OCOP 3 Sao (QĐ 1991/QĐ-UBND ngày 29/05/2025), HACCP & ISO 22000:2018.',
+          '<strong>Đặc trưng:</strong> Chọn phần thịt nạc săn chắc từ đàn heo rừng thả rông, tẩm ướp gia vị tự nhiên, xé sợi ngọt đậm.',
+          '<strong>Sử dụng:</strong> Hấp nóng hoặc nướng sơ, chấm tương ớt / chẩm chéo — cực kỳ tiện lợi cho tiệc & quà tặng.'
+        ]
+      },
+      {
+        id: 'gio-thu',
+        name: 'Giò Thủ Heo Rừng',
+        img: 'assets/prod-gio-thu.jpg',
+        badges: [{ text: '★ OCOP 3 Sao', cls: 'badge-ocop' }, { text: 'Có sẵn', cls: 'badge-green' }],
+        priceText: '670.000đ',
+        unitText: '/kg (gồm VAT)',
+        short: 'Tai & mũi heo rừng (80%), da heo rừng (15%), nấm mèo (4%), gia vị (1%). Độ giòn sần sật tự nhiên, thơm đậm vị.',
+        url: 'https://thucphamsachduymanh.com/san-pham/giothu/',
+        specs: [
+          '<strong>Chứng nhận:</strong> OCOP 3 Sao (QĐ 1991/QĐ-UBND ngày 29/05/2025) — Nguyên liệu trực tiếp từ đàn heo rừng Duy Mạnh.',
+          '<strong>Thành phần chuẩn:</strong> Tai và mũi heo rừng (80%), da heo rừng (15%), nấm mèo (4%), gia vị (1%).',
+          '<strong>Hướng dẫn sử dụng:</strong> Cắt lát sử dụng trực tiếp hoặc dùng chế biến các món ăn kèm.',
+          '<strong>Hạn sử dụng:</strong> 12 giờ nhiệt độ thường · 3 ngày ngăn mát tủ lạnh · 6 tháng ngăn đông tủ lạnh.'
+        ]
+      },
+      {
+        id: 'ngam-chua-ngot',
+        name: 'Thịt Heo Rừng Ngâm Chua Ngọt',
+        img: 'assets/prod-ngam-chua-ngot.jpg',
+        badges: [{ text: 'TCVN 7050:2020', cls: 'badge-gold' }, { text: 'Mở nắp ăn ngay', cls: 'badge-green' }],
+        priceText: 'Liên hệ báo giá',
+        unitText: 'theo hũ / kg',
+        short: 'Thịt heo rừng chọn lọc ngâm nước mắm chua ngọt hài hòa, lớp bì giòn sật không ngấy, dùng ngay cho bữa cơm & bàn tiệc.',
+        url: 'https://thucphamsachduymanh.com/san-pham/thit-heo-rung-ngam-chua-ngot/',
+        specs: [
+          '<strong>Chứng nhận hợp chuẩn:</strong> TCVN 7050:2020 (Số GL 0666/2025-PRO — GLOBALCERT) & HACCP.',
+          '<strong>Hương vị:</strong> Lớp da heo rừng giòn sật, thịt săn chắc thấm đẫm vị mặn ngọt cay nhẹ hài hòa.',
+          '<strong>Phục vụ:</strong> Bán lẻ hộ gia đình & cung ứng sỉ cho nhà hàng, quán nhậu, đặc sản miền Trung.'
+        ]
+      },
+      {
+        id: 'kho-quet',
+        name: 'Thịt Heo Rừng Kho Quẹt',
+        img: 'assets/prod-kho-quet.jpg',
+        badges: [{ text: 'Đặc sản ăn liền', cls: 'badge-green' }],
+        priceText: 'Liên hệ báo giá',
+        unitText: 'theo hũ / kg',
+        short: 'Chế biến đậm đà từ thịt heo rừng thả rông, sánh thơm tiêu ớt, ăn kèm cơm nóng, cơm cháy hoặc rau củ luộc cực bắt vị.',
+        url: 'https://thucphamsachduymanh.com/san-pham/thit-heo-rung-kho-quet/',
+        specs: [
+          '<strong>Nguồn nguyên liệu:</strong> 100% thịt heo rừng lai Duy Mạnh, sơ chế tại nhà máy đạt ISO 22000 & HACCP.',
+          '<strong>Tiện lợi:</strong> Hâm nóng dùng ngay, phù hợp bữa cơm gia đình, du lịch & thực đơn nhà hàng Việt.'
+        ]
+      },
+      {
+        id: 'kho-ruoc-sa',
+        name: 'Thịt Heo Rừng Kho Ruốc Sả',
+        img: 'assets/prod-kho-ruoc-sa.jpg',
+        badges: [{ text: 'Đặc sản miền Trung', cls: 'badge-green' }],
+        priceText: 'Liên hệ báo giá',
+        unitText: 'theo hũ / kg',
+        short: 'Hương ruốc sả đặc trưng miền Trung hòa quyện cùng thịt heo rừng săn ngọt, đậm đà hao cơm, đóng gói vệ sinh tiện dụng.',
+        url: 'https://thucphamsachduymanh.com/san-pham/thit-heo-rung-kho-ruoc-sa/',
+        specs: [
+          '<strong>Hương vị bản địa:</strong> Kết hợp mắm ruốc thơm nồng, sả băm tươi và thịt heo rừng lai thả rông.',
+          '<strong>Kiểm soát an toàn:</strong> Đạt chuẩn VSATTP TP. Đà Nẵng & HACCP (TCVN 5603:2023).'
+        ]
+      },
+      {
+        id: 'thit-de-be',
+        name: 'Thịt Bê Cỏ & Dê Núi Tươi Sạch',
+        img: 'assets/prod-thit-de.jpg',
+        badges: [{ text: 'VietGAHP', cls: 'badge-green' }, { text: 'Đủ VAT', cls: 'badge-gold' }],
+        priceText: '195.000đ – 900.000đ',
+        unitText: '/kg',
+        short: 'Bê cỏ móc hàm, đùi bê nguyên, dê núi nguyên con (có/không đầu), đùi dê nguyên tảng & lòng dê — tươi sạch mỗi ngày.',
+        url: 'https://thucphamsachduymanh.com/san-pham/thit-de/',
+        specs: [
+          '<strong>Chứng nhận trang trại:</strong> VietGAHP (Bò thịt, Dê thịt, Lợn, Gà thịt, Vịt thịt — Mã VietGAP-CN-18-17-48-26-01).',
+          '<strong>Sản phẩm sẵn có:</strong> Bê cỏ móc hàm 195k/kg, Đùi bê nguyên 500k/kg, Dê nguyên con 750k–800k/kg, Đùi dê 900k/kg, Lòng dê 470k/kg.'
+        ]
+      },
+      {
+        id: 'ga-vit-tha-vuon',
+        name: 'Gà, Vịt & Thỏ Thả Vườn',
+        img: 'assets/prod-thit-ga.jpg',
+        badges: [{ text: 'VietGAHP', cls: 'badge-green' }, { text: 'Tươi & Chế biến', cls: 'badge-gold' }],
+        priceText: '175.000đ – 600.000đ',
+        unitText: '/kg · món sẵn từ 100k',
+        short: 'Gà tre, gà chọi, gà ta thuần, gà H’Mông, vịt xiêm, vịt trời, vịt cỏ, thỏ núi & lạp xưởng gà. Có sẵn món nướng/hấp tặng miến.',
+        url: 'https://thucphamsachduymanh.com/san-pham/thit-ga/',
+        specs: [
+          '<strong>Chứng nhận:</strong> Trang trại chăn nuôi đạt chuẩn VietGAHP, kiểm dịch rõ ràng, nguồn thức ăn tự nhiên.',
+          '<strong>Lựa chọn linh hoạt:</strong> Tươi sống (làm sạch móc hàm hoặc có nội tạng) và món nóng chế biến sẵn (Gà ta nướng / Vịt cỏ hấp tặng 1 phần miến).'
+        ]
+      }
+    ];
+
+    // ================= 2. FULL MENU DATA (WEB + OFFICIAL PRICE SHEETS) =================
+    const MENU_GROUPS = {
+      heorung: [
+        { id: 'hr-01', name: 'Heo rừng nguyên con F1', price: 249000, unit: 'kg', tags: ['ocop', 'fresh'], badge: 'OCOP 4★' },
+        { id: 'hr-02', name: 'Heo rừng nguyên con F2', price: 224000, unit: 'kg', tags: ['ocop', 'fresh'], badge: 'OCOP 4★' },
+        { id: 'hr-03', name: 'Heo rừng móc hàm F1', price: 356000, unit: 'kg', tags: ['ocop', 'fresh'], badge: 'OCOP 4★' },
+        { id: 'hr-04', name: 'Heo rừng móc hàm F2', price: 331000, unit: 'kg', tags: ['ocop', 'fresh'], badge: 'OCOP 4★' },
+        { id: 'hr-05', name: 'Ba chỉ heo rừng', price: 720000, unit: 'kg', tags: ['ocop', 'fresh'], sub: 'Bì dày giòn, nạc mỡ đan xen chuẩn vị' },
+        { id: 'hr-06', name: 'Mông, vai heo rừng', price: 615000, unit: 'kg', tags: ['ocop', 'fresh'], sub: 'Thịt nạc săn chắc, ít mỡ, ngọt đậm' },
+        { id: 'hr-07', name: 'Sườn non heo rừng', price: 556000, unit: 'kg', tags: ['ocop', 'fresh'] },
+        { id: 'hr-08', name: 'Xương heo rừng', price: 206000, unit: 'kg', tags: ['ocop', 'fresh'] },
+        { id: 'hr-09', name: 'Xương đuôi heo rừng', price: 494000, unit: 'kg', tags: ['ocop', 'fresh'] },
+        { id: 'hr-10', name: 'Giò heo rừng', price: 494000, unit: 'kg', tags: ['ocop', 'fresh'] },
+        { id: 'hr-11', name: 'Lòng heo rừng (nguyên bộ)', price: 220000, unit: 'kg', tags: ['fresh'] },
+        { id: 'hr-12', name: 'Mỡ heo rừng lai (đã rán lọc sạch)', price: 431000, unit: 'kg', tags: ['ready'], sub: 'Đã rán lọc sạch, thơm ngậy tự nhiên' },
+        { id: 'hr-13', name: 'Mỡ heo rừng lai (mỡ nguyên)', price: 344000, unit: 'kg', tags: ['fresh'], sub: 'Mỡ tươi nguyên tảng' }
+      ],
+      dacsan: [
+        { id: 'ds-01', name: 'Đùi Heo Rừng Luxury (Hộp Quà)', price: 2000000, unit: 'cái', tags: ['ready'], badge: 'Luxury · Có sẵn', highlight: true, sub: 'Quà biếu cao cấp, đóng hộp sang trọng' },
+        { id: 'ds-02', name: 'Thịt heo rừng lai gác bếp', price: 1950000, unit: 'kg', tags: ['ocop', 'ready'], badge: 'OCOP 3★', highlight: true, sub: 'Đạt chuẩn OCOP 3 Sao 2025 · Có sẵn' },
+        { id: 'ds-03', name: 'Lạp xưởng heo rừng', price: 700000, unit: 'kg', tags: ['ready'], badge: 'Có sẵn' },
+        { id: 'ds-04', name: 'Giò thủ heo rừng', price: 670000, unit: 'kg', tags: ['ocop', 'ready'], badge: 'OCOP 3★', sub: '80% tai mũi, 15% da, 4% nấm mèo, 1% gia vị · Có sẵn' },
+        { id: 'ds-05', name: 'Dồi heo rừng', price: 600000, unit: 'kg', tags: ['ready'], badge: 'Có sẵn' },
+        { id: 'ds-06', name: 'Thịt heo rừng ngâm chua ngọt', price: 0, unit: 'Liên hệ', tags: ['ready'], badge: 'TCVN 7050', sub: 'Hợp chuẩn TCVN 7050:2020 · Báo giá theo hũ/kg' },
+        { id: 'ds-07', name: 'Thịt heo rừng kho quẹt', price: 0, unit: 'Liên hệ', tags: ['ready'], sub: 'Đặc sản ăn liền từ web Duy Mạnh · Báo giá theo quy cách' },
+        { id: 'ds-08', name: 'Thịt heo rừng kho ruốc sả', price: 0, unit: 'Liên hệ', tags: ['ready'], sub: 'Hương sả ruốc miền Trung · Báo giá theo quy cách' }
+      ],
+      monnong: [
+        { subhead: 'Món đặc sản bếp Duy Mạnh (Đặt tiệc / Chế biến nóng)' },
+        { id: 'mn-xao-lan', name: 'Thịt heo rừng xào lăn', price: 0, unit: 'phần', tags: ['ready'], badge: 'Đặc sản', sub: 'Xào lửa lớn cùng sả ớt & nước cốt dừa béo thơm, ăn kèm bánh mì' },
+        { id: 'mn-06', name: 'Thịt heo rừng giả cầy', price: 350000, unit: 'phần', tags: ['ready'], wait: 'Đặt trước 1–2h', sub: 'Chân giò & sườn nấu riềng, mẻ, mắm tôm đậm đà, ăn kèm bún tươi' },
+        { id: 'mn-nuong-rieng', name: 'Thịt heo rừng nướng riềng mẻ', price: 0, unit: 'phần', tags: ['ready'], badge: 'Đặc sản', sub: 'Ướp riềng mẻ chuẩn vị, nướng than hoa lớp bì vàng giòn thơm lừng' },
+        { id: 'mn-khoai-mon', name: 'Thịt heo rừng nấu khoai môn', price: 0, unit: 'nồi/phần', tags: ['ready'], wait: 'Đặt trước 1–2h', sub: 'Hầm mềm cùng khoai môn bùi béo, nước dùng ngọt thanh bổ dưỡng' },
+        { id: 'mn-goi-chuoi', name: 'Gỏi heo rừng hoa chuối', price: 0, unit: 'phần', tags: ['ready'], badge: 'Khai vị', sub: 'Thịt heo rừng thái mỏng trộn hoa chuối giòn, đậu phộng & nước mắm chua ngọt' },
+        { id: 'mn-doi', name: 'Dồi heo rừng', price: 600000, unit: 'kg', tags: ['ready'], badge: 'Có sẵn', sub: 'Nhân thịt heo rừng, sụn & rau thơm nhồi chắc tay, chiên/nướng vàng thơm' },
+        { id: 'mn-07', name: 'Thịt heo rừng hấp sả gừng', price: 400000, unit: 'phần', tags: ['ready'], wait: 'Đặt trước 1–2h', sub: 'Hấp sả gừng giữ trọn vị ngọt tự nhiên, chấm muối tiêu chanh hoặc chao' },
+        { id: 'mn-ca-ri', name: 'Thịt heo rừng nấu cà ri', price: 0, unit: 'nồi/phần', tags: ['ready'], wait: 'Đặt trước 1–2h', sub: 'Hầm đậm vị cà ri, khoai lang & nước cốt dừa sánh béo, chấm bánh mì' },
+        { id: 'mn-chao-long', name: 'Cháo lòng thả heo rừng', price: 0, unit: 'nồi/tô', tags: ['ready'], badge: 'Đặc sản', sub: 'Cháo gạo thơm ninh ngọt từ xương heo rừng, kèm lòng dồi tươi sạch, hành ngò & tiêu cay' },
+        { subhead: 'Món nướng & nhậu sẵn có' },
+        { id: 'mn-01', name: 'Xiên heo rừng nướng', price: 100000, unit: '3 cây', tags: ['ready'], badge: 'Có sẵn' },
+        { id: 'mn-02', name: 'Xiên heo rừng tươi (ướp sẵn)', price: 450000, unit: 'kg', tags: ['ready', 'fresh'], badge: 'Có sẵn' },
+        { id: 'mn-03', name: 'Lòng heo rừng nướng', price: 250000, unit: 'kg', tags: ['ready'], badge: 'Có sẵn' },
+        { id: 'mn-04', name: 'Xương heo nướng', price: 80000, unit: 'phần', tags: ['ready'], badge: 'Có sẵn' },
+        { id: 'mn-05', name: 'Xương má hàm nướng', price: 100000, unit: 'phần', tags: ['ready'], badge: 'Có sẵn' }
+      ],
+      bede: [
+        { subhead: 'Bê cỏ tươi (VietGAHP)' },
+        { id: 'bd-01', name: 'Bê cỏ móc hàm', price: 195000, unit: 'kg', tags: ['fresh'] },
+        { id: 'bd-02', name: 'Đùi bê nguyên', price: 500000, unit: 'kg', tags: ['fresh'] },
+        { subhead: 'Dê núi móc hàm (VietGAHP)' },
+        { id: 'bd-03', name: 'Dê nguyên con (không đầu)', price: 800000, unit: 'kg', tags: ['fresh'], sub: 'Đã làm sạch không bao gồm đầu' },
+        { id: 'bd-04', name: 'Dê nguyên con (gồm cả đầu)', price: 750000, unit: 'kg', tags: ['fresh'], sub: 'Đã làm sạch bao gồm cả đầu' },
+        { id: 'bd-05', name: 'Đùi dê nguyên tảng', price: 900000, unit: 'kg', tags: ['fresh'], highlight: true },
+        { id: 'bd-06', name: 'Lòng dê tươi sạch', price: 470000, unit: 'kg', tags: ['fresh'] }
+      ],
+      gavit: [
+        { subhead: 'Tươi sống thả rông (Đơn giá / kg)' },
+        { id: 'gv-01', name: 'Gà tre đặc biệt', price: 285000, price2: 270000, unit: 'kg', tags: ['fresh'] },
+        { id: 'gv-02', name: 'Gà chọi loại 1', price: 350000, price2: 320000, unit: 'kg', tags: ['fresh'] },
+        { id: 'gv-03', name: 'Gà ta thuần loại 1', price: 350000, price2: 320000, unit: 'kg', tags: ['fresh'] },
+        { id: 'gv-04', name: 'Gà H’Mông', price: 365000, price2: 335000, unit: 'kg', tags: ['fresh'] },
+        { id: 'gv-05', name: 'Vịt xiêm loại 1', price: 195000, price2: 175000, unit: 'kg', tags: ['fresh'] },
+        { id: 'gv-06', name: 'Vịt trời nguyên con', price: 310000, price2: null, unit: 'kg', tags: ['fresh'] },
+        { id: 'gv-07', name: 'Vịt cỏ loại 1', price: 195000, price2: 175000, unit: 'kg', tags: ['fresh'] },
+        { id: 'gv-08', name: 'Thỏ núi', price: 550000, price2: 500000, unit: 'kg', tags: ['fresh'] },
+        { id: 'gv-09', name: 'Lạp xưởng gà', price: 600000, price2: null, unit: 'kg', tags: ['ready'], badge: 'Chế biến' },
+        { subhead: 'Gà, vịt thả vườn chế biến sẵn (Có sẵn)' },
+        { id: 'gv-10', name: 'Gà chọi phi lê nướng', price: 150000, price2: null, unit: 'phần', tags: ['ready'], badge: 'Có sẵn' },
+        { id: 'gv-11', name: 'Gà H’Mông hấp', price: 400000, price2: null, unit: 'con', tags: ['ready'], badge: 'Có sẵn' },
+        { id: 'gv-12', name: 'Mề gà chế biến', price: 100000, price2: null, unit: 'phần', tags: ['ready'], badge: 'Có sẵn' },
+        { id: 'gv-13', name: 'Gà ta nướng nguyên con', price: 350000, price2: null, unit: 'con', tags: ['ready'], badge: 'Tặng 1 phần miến' },
+        { id: 'gv-14', name: 'Vịt cỏ hấp nguyên con', price: 280000, price2: null, unit: 'con', tags: ['ready'], badge: 'Tặng 1 phần miến' }
+      ],
+      douong: [
+        { id: 'du-01', name: 'Bia Heineken', price: 25000, unit: 'lon', tags: ['ready'] },
+        { id: 'du-02', name: 'Bia Tiger', price: 22000, unit: 'lon', tags: ['ready'] },
+        { id: 'du-03', name: 'Bia Larue / Huda', price: 15000, unit: 'lon', tags: ['ready'] },
+        { id: 'du-04', name: 'Nước ngọt các loại', price: 15000, unit: 'lon', tags: ['ready'] },
+        { id: 'du-05', name: 'Nước suối tinh khiết', price: 10000, unit: 'chai', tags: ['ready'] }
+      ]
+    };
+
+    // ================= 3. OFFICIAL VERIFIED CERTIFICATIONS DATA =================
+    const CERTIFICATES = {
+      'ocop-tuoisong': {
+        code: 'OCOP 4 SAO · ĐẦU TIÊN ĐÀ NẴNG',
+        codeCls: '',
+        title: 'Chứng Nhận OCOP 4 Sao — Thịt Heo Rừng Tươi',
+        issuer: 'UBND TP. Đà Nẵng (Thịt tươi OCOP 4 Sao đầu tiên tại Đà Nẵng)',
+        validity: 'Hạng 4 Sao (Nâng hạng từ nền tảng OCOP 3 Sao QĐ 1991/QĐ-UBND)',
+        scope: 'Thịt heo rừng lai tươi sống Duy Mạnh · Kèm 2 SP OCOP 3 Sao (Gác bếp & Giò thủ)',
+        img: 'assets/cert-ocop-tuoisong.png',
+        showInMainGrid: true
+      },
+      'iso22000': {
+        code: 'GL 0867/2026-FSMS',
+        codeCls: 'green',
+        title: 'ISO 22000:2018 (Quản Lý ATTP)',
+        issuer: 'GLOBALCERT (Công nhận IAF · VICAS 021-FSMS)',
+        validity: '04/05/2026 – 03/05/2029',
+        scope: 'Sơ chế, chế biến, kinh doanh thịt heo rừng tươi, quay, tẩm vị, nước hầm xương',
+        img: 'assets/cert-iso22000.png',
+        showInMainGrid: true
+      },
+      'haccp': {
+        code: 'JICA-HT-48-25-004',
+        codeCls: 'green',
+        title: 'HACCP · TCVN 5603:2023',
+        issuer: 'Công ty TNHH Chứng nhận JICA',
+        validity: '15/12/2025 – 14/12/2028',
+        scope: 'Phân tích mối nguy & kiểm soát tới hạn: Thịt, SP từ thịt, gia vị, nước sốt, trứng gà',
+        img: 'assets/cert-haccp.png',
+        showInMainGrid: true
+      },
+      'vietgahp': {
+        code: 'VietGAP-CN-18-17-48-26-01',
+        codeCls: 'green',
+        title: 'VietGAHP Thực Hành Chăn Nuôi Tốt',
+        issuer: 'CP Chứng nhận & Kiểm nghiệm FAO (Bộ NN&PTNT)',
+        validity: '21/03/2026 – 20/03/2028',
+        scope: 'Bò thịt, Dê thịt, Lợn, Gà thịt, Vịt thịt · Quy mô 20.200 con/năm (215 tấn/năm)',
+        img: 'assets/cert-vietgahp.png',
+        showInMainGrid: true
+      },
+      'vsattp': {
+        code: '540/2024/ATTP-ĐNa',
+        codeCls: 'green',
+        title: 'Cơ Sở Đủ Điều Kiện VSATTP',
+        issuer: 'Ban Quản lý An toàn Thực phẩm TP. Đà Nẵng',
+        validity: 'Cấp 26/02/2025 · Hiệu lực đến 02/12/2027',
+        scope: 'Đủ điều kiện an toàn thực phẩm sơ chế, chế biến, kinh doanh thịt & sản phẩm từ thịt',
+        img: 'assets/cert-vsattp.png',
+        showInMainGrid: true
+      },
+      'tcvn7050': {
+        code: 'GL 0666/2025-PRO',
+        codeCls: '',
+        title: 'Hợp Chuẩn TCVN 7050:2020',
+        issuer: 'GLOBALCERT (VICAS 021-PRO)',
+        validity: '06/12/2025 – 05/12/2028',
+        scope: 'Chứng nhận sản phẩm phù hợp tiêu chuẩn: Thịt heo rừng ngâm mắm',
+        img: 'assets/cert-tcvn7050.png',
+        showInMainGrid: true
+      },
+      // Additional OCOP individual certificates
+      'ocop-gacbep': {
+        code: 'QĐ 1991/QĐ-UBND · 3 SAO',
+        codeCls: '',
+        title: 'Chứng Nhận OCOP 3 Sao — Thịt Heo Rừng Gác Bếp',
+        issuer: 'UBND Huyện Hòa Vang, TP. Đà Nẵng',
+        validity: '29/05/2025 – 29/05/2028 (03 năm)',
+        scope: 'Sản phẩm: Thịt heo rừng gác bếp — Công ty CP Sản xuất – Thương mại Duy Mạnh',
+        img: 'assets/cert-ocop-gacbep.png',
+        showInMainGrid: false
+      },
+      'ocop-giothu': {
+        code: 'QĐ 1991/QĐ-UBND · 3 SAO',
+        codeCls: '',
+        title: 'Chứng Nhận OCOP 3 Sao — Giò Thủ',
+        issuer: 'UBND Huyện Hòa Vang, TP. Đà Nẵng',
+        validity: '29/05/2025 – 29/05/2028 (03 năm)',
+        scope: 'Sản phẩm: Giò thủ — Công ty CP Sản xuất – Thương mại Duy Mạnh',
+        img: 'assets/cert-ocop-giothu.png',
+        showInMainGrid: false
+      },
+      // Prestige Awards & Memberships
+      'top100': {
+        code: '55/QĐ/UBTW-DNT',
+        codeCls: '',
+        title: 'TOP 100 Doanh Nhân Trẻ Khởi Nghiệp Xuất Sắc 2026',
+        issuer: 'Hội Doanh nhân trẻ Việt Nam & TW Hội LHTN Việt Nam',
+        validity: 'Hà Nội, ngày 09/06/2026',
+        scope: 'Vinh danh Tổng Giám đốc Nguyễn Văn Mạnh — Công ty CP SX-TM Duy Mạnh',
+        img: 'assets/cert-top100.png',
+        showInMainGrid: false
+      },
+      'danasme': {
+        code: '40/HV-HH',
+        codeCls: 'green',
+        title: 'Hội Viên Hiệp Hội DNNVV & Hội DNT Đà Nẵng',
+        issuer: 'DANASME & Hội Doanh nhân trẻ Đà Nẵng (YBA)',
+        validity: 'Chứng nhận chính thức năm 2025',
+        scope: 'Khẳng định uy tín doanh nghiệp thành viên cộng đồng doanh nhân TP. Đà Nẵng',
+        img: 'assets/cert-danasme.png',
+        showInMainGrid: false
+      },
+      'festival': {
+        code: 'FESTIVAL QUỐC TẾ 2025',
+        codeCls: 'green',
+        title: 'Festival Bảo Tồn & Phát Triển Làng Nghề Quốc Tế 2025',
+        issuer: 'Bộ Nông nghiệp & Môi trường · UBND TP. Hà Nội',
+        validity: 'Hà Nội, ngày 18/11/2025',
+        scope: 'Đơn vị tiêu biểu đại diện Phường Hòa Khánh, TP. Đà Nẵng tham gia Festival Quốc tế',
+        img: 'assets/cert-festival.png',
+        showInMainGrid: false
+      }
+    };
+
+    const AWARDS_LIST = [
+      { key: 'top100', title: 'TOP 100 Doanh Nhân Trẻ 2026', sub: 'Hội Doanh nhân trẻ Việt Nam', img: 'assets/cert-top100.png' },
+      { key: 'danasme', title: 'Hội Viên DANASME & YBA Đà Nẵng', sub: 'Cộng đồng Doanh nghiệp Đà Nẵng', img: 'assets/cert-danasme.png' },
+      { key: 'festival', title: 'Festival Làng Nghề Quốc Tế 2025', sub: 'Bộ Nông nghiệp & Môi trường', img: 'assets/cert-festival.png' }
+    ];
+
+    // ================= HELPER FORMATTERS =================
+    const fmtPrice = (n) => n ? n.toLocaleString('vi-VN') + 'đ' : 'Liên hệ';
+    const allItemsMap = {};
+    BANQUET_SETS.forEach(s => { allItemsMap[s.id] = s; });
+    Object.values(MENU_GROUPS).forEach(list => {
+      list.forEach(item => { if (item.id) allItemsMap[item.id] = item; });
+    });
+
+    function renderBanquetSets() {
+      const grid = document.getElementById('banquetGrid');
+      if (!grid) return;
+      grid.innerHTML = BANQUET_SETS.map(s => `
+        <div class="banquet-card ${s.featured ? 'featured' : ''}">
+          <div class="banquet-head">
+            <div class="banquet-kicker">${s.kicker}</div>
+            <h3>${s.name}</h3>
+            <span class="banquet-guests">${s.guests}</span>
+          </div>
+          <ul class="banquet-list">
+            ${s.dishes.map(d => `<li><span>${d}</span></li>`).join('')}
+          </ul>
+          <div class="banquet-foot">
+            <div class="banquet-price">
+              Báo giá trọn gói / ${s.unit}
+              <small>Đã gồm VAT · Tùy biến món theo yêu cầu</small>
+            </div>
+            <button class="btn-banquet" type="button" onclick="addToCart('${s.id}')">+ Chọn đặt mâm</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // ================= RENDER FEATURED CARDS =================
+    function renderFeatured() {
+      const grid = document.getElementById('featuredGrid');
+      grid.innerHTML = FEATURED_PRODUCTS.map(p => `
+        <div class="feat-card">
+          <div class="feat-img-wrap">
+            <img src="${p.img}" alt="${p.name}" loading="lazy" />
+            <div class="feat-badges">
+              ${p.badges.map(b => `<span class="badge ${b.cls}">${b.text}</span>`).join('')}
+            </div>
+          </div>
+          <div class="feat-body">
+            <h3>${p.name}</h3>
+            <p class="feat-desc">${p.short}</p>
+            <div class="feat-foot">
+              <div class="feat-price">${p.priceText} <small>${p.unitText}</small></div>
+              <button class="btn-mini" type="button" onclick="openProdModal('${p.id}')">Xem chi tiết</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // ================= RENDER MENU TABLES =================
+    function renderStandardTable(tbodyId, items) {
+      const tbody = document.getElementById(tbodyId);
+      tbody.innerHTML = items.map(item => {
+        if (item.subhead) {
+          return `<tr class="subhead-row"><td colspan="3">${item.subhead}</td></tr>`;
+        }
+        const badgeHtml = item.badge
+          ? `<span class="badge ${item.badge.includes('OCOP') ? 'badge-ocop' : 'badge-soft'}">${item.badge}</span>`
+          : '';
+        const waitHtml = item.wait ? `<span class="badge badge-wait">${item.wait}</span>` : '';
+        const priceHtml = item.price > 0
+          ? `<span class="price-val ${item.highlight ? 'highlight' : ''}">${fmtPrice(item.price)}</span><span class="price-unit">/${item.unit}</span>`
+          : `<span class="price-contact">Báo giá</span>`;
+        const btnHtml = `<button class="btn-add" type="button" onclick="addToCart('${item.id}')" title="Thêm vào phiếu đặt hàng / báo giá">+</button>`;
+
+        return `
+          <tr data-name="${item.name.toLowerCase()}" data-tags="${(item.tags || []).join(' ')}">
+            <td>
+              <div class="item-name">${item.name} ${badgeHtml} ${waitHtml}</div>
+              ${item.sub ? `<span class="item-sub">${item.sub}</span>` : ''}
+            </td>
+            <td class="r">${priceHtml}</td>
+            <td class="c">${btnHtml}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderDualTable(tbodyId, items) {
+      const tbody = document.getElementById(tbodyId);
+      tbody.innerHTML = items.map(item => {
+        if (item.subhead) {
+          return `<tr class="subhead-row"><td colspan="4">${item.subhead}</td></tr>`;
+        }
+        const badgeHtml = item.badge ? `<span class="badge badge-soft">${item.badge}</span>` : '';
+        const p2Html = item.price2
+          ? `<span class="price-val">${fmtPrice(item.price2)}</span><span class="price-unit">/${item.unit}</span>`
+          : `<span style="color:#B5AE9E;">—</span>`;
+        return `
+          <tr data-name="${item.name.toLowerCase()}" data-tags="${(item.tags || []).join(' ')}">
+            <td>
+              <div class="item-name">${item.name} ${badgeHtml}</div>
+            </td>
+            <td class="r"><span class="price-val">${fmtPrice(item.price)}</span><span class="price-unit">/${item.unit}</span></td>
+            <td class="r">${p2Html}</td>
+            <td class="c"><button class="btn-add" type="button" onclick="addToCart('${item.id}')" title="Thêm vào phiếu đặt hàng">+</button></td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    // ================= RENDER CERTIFICATIONS & AWARDS =================
+    function renderCertifications() {
+      const grid = document.getElementById('certGrid');
+      const mainCerts = Object.entries(CERTIFICATES).filter(([, c]) => c.showInMainGrid);
+      grid.innerHTML = mainCerts.map(([key, c]) => `
+        <div class="cert-card" onclick="openCertModal('${key}')" role="button" tabindex="0">
+          <div class="cert-thumb">
+            <img src="${c.img}" alt="${c.title}" loading="lazy" />
+            <span class="cert-zoom-tag">Xem gốc</span>
+          </div>
+          <div class="cert-info">
+            <span class="cert-code ${c.codeCls}">${c.code}</span>
+            <h4>${c.title}</h4>
+            <div class="cert-meta">
+              <div><strong>Đơn vị cấp:</strong> ${c.issuer}</div>
+              <div><strong>Hiệu lực:</strong> ${c.validity}</div>
+              <div><strong>Phạm vi:</strong> ${c.scope}</div>
+            </div>
+            <span class="cert-action">Phóng to chứng nhận →</span>
+          </div>
+        </div>
+      `).join('');
+
+      const awardsEl = document.getElementById('awardsRibbon');
+      awardsEl.innerHTML = AWARDS_LIST.map(a => `
+        <div class="award-pill" onclick="openCertModal('${a.key}')" role="button" tabindex="0">
+          <img src="${a.img}" alt="${a.title}" loading="lazy" />
+          <div>
+            <strong>${a.title}</strong>
+            <span>${a.sub} · Xem chứng nhận</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // ================= SEARCH & FILTER =================
+    let currentFilter = 'all';
+    function applyFilter() {
+      const q = document.getElementById('menuSearch').value.trim().toLowerCase();
+      document.querySelectorAll('.menu-table tbody tr[data-name]').forEach(row => {
+        const name = row.getAttribute('data-name') || '';
+        const tags = (row.getAttribute('data-tags') || '').split(' ');
+        const matchQ = !q || name.includes(q);
+        const matchF = currentFilter === 'all' || tags.includes(currentFilter);
+        row.classList.toggle('is-hidden', !(matchQ && matchF));
+      });
+    }
+
+    document.getElementById('menuSearch').addEventListener('input', applyFilter);
+    document.querySelectorAll('#filterChips .chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#filterChips .chip').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentFilter = btn.dataset.filter;
+        applyFilter();
+      });
+    });
+
+    // ================= MODALS =================
+    function openCertModal(key) {
+      const c = CERTIFICATES[key];
+      if (!c) return;
+      document.getElementById('certModalTitle').textContent = c.title;
+      document.getElementById('certModalBody').innerHTML = `
+        <img class="cert-modal-img" src="${c.img}" alt="${c.title}" />
+        <ul class="spec-list">
+          <li><strong>Mã số / Quyết định:</strong> ${c.code}</li>
+          <li><strong>Đơn vị cấp chứng nhận:</strong> ${c.issuer}</li>
+          <li><strong>Thời hạn hiệu lực:</strong> ${c.validity}</li>
+          <li><strong>Phạm vi chứng nhận:</strong> ${c.scope}</li>
+          <li><strong>Đơn vị được chứng nhận:</strong> Công ty Cổ phần Sản xuất – Thương mại Duy Mạnh (MST: 0402243789)</li>
+        </ul>
+      `;
+      document.getElementById('certModal').classList.add('open');
+    }
+
+    function openProdModal(id) {
+      const p = FEATURED_PRODUCTS.find(x => x.id === id);
+      if (!p) return;
+      document.getElementById('prodModalTitle').textContent = p.name;
+      document.getElementById('prodModalBody').innerHTML = `
+        <div class="prod-modal-grid">
+          <img src="${p.img}" alt="${p.name}" />
+          <div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
+              ${p.badges.map(b => `<span class="badge ${b.cls}">${b.text}</span>`).join('')}
+            </div>
+            <div style="font-size:1.15rem;font-weight:800;color:var(--ruby);margin-bottom:8px;">
+              ${p.priceText} <span style="font-size:0.8rem;font-weight:500;color:var(--muted);">${p.unitText}</span>
+            </div>
+            <p style="font-size:0.88rem;color:var(--muted);">${p.short}</p>
+            <ul class="spec-list">
+              ${p.specs.map(s => `<li>${s}</li>`).join('')}
+            </ul>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">
+              <a class="btn-cta gold" href="https://zalo.me/0934486779" target="_blank" rel="noopener">Đặt mua qua Zalo</a>
+              <a class="btn-cta outline" style="color:var(--forest);border-color:var(--forest);" href="${p.url}" target="_blank" rel="noopener">Xem trên Website</a>
+            </div>
+          </div>
+        </div>
+      `;
+      document.getElementById('prodModal').classList.add('open');
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('open');
+    }
+
+    ['certModal', 'prodModal'].forEach(id => {
+      document.getElementById(id).addEventListener('click', (e) => {
+        if (e.target.id === id) closeModal(id);
+      });
+    });
+
+    // ================= QUICK ORDER / QUOTE CART =================
+    const cart = {};
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.remove('show'), 2100);
+    }
+
+    function addToCart(itemId) {
+      const item = allItemsMap[itemId];
+      if (!item) return;
+      cart[itemId] = (cart[itemId] || 0) + 1;
+      renderCart();
+      showToast(`Đã thêm "${item.name}" vào phiếu đặt hàng`);
+    }
+
+    function updateQty(itemId, delta) {
+      cart[itemId] = (cart[itemId] || 0) + delta;
+      if (cart[itemId] <= 0) delete cart[itemId];
+      renderCart();
+    }
+
+    function renderCart() {
+      const entries = Object.entries(cart);
+      const count = entries.reduce((sum, [, q]) => sum + q, 0);
+      document.getElementById('cartCount').textContent = count;
+
+      const listEl = document.getElementById('cartList');
+      let total = 0;
+      let hasQuoteItem = false;
+
+      if (!entries.length) {
+        listEl.innerHTML = `
+          <div class="drawer-empty">
+            Chưa có sản phẩm nào trong phiếu.<br/>
+            Hãy bấm dấu <strong>+</strong> cạnh từng món trong menu để ước tính đơn hàng &amp; gửi nhanh qua Zalo <strong>0934 486 779</strong>.
+          </div>
+        `;
+      } else {
+        listEl.innerHTML = entries.map(([id, qty]) => {
+          const item = allItemsMap[id];
+          const sub = (item.price || 0) * qty;
+          total += sub;
+          if (!item.price) hasQuoteItem = true;
+          const linePrice = item.price > 0
+            ? `${fmtPrice(item.price)}/${item.unit} · Thành tiền: <strong>${fmtPrice(sub)}</strong>`
+            : `Đơn vị: ${item.unit} · <strong>Nhận báo giá qua Zalo</strong>`;
+          return `
+            <div class="cart-row">
+              <div class="cart-row-info">
+                <strong>${item.name}</strong>
+                <span>${linePrice}</span>
+              </div>
+              <div class="qty-ctrl">
+                <button type="button" onclick="updateQty('${id}', -1)">−</button>
+                <span>${qty}</span>
+                <button type="button" onclick="updateQty('${id}', 1)">+</button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      document.getElementById('cartTotal').textContent = total > 0
+        ? (hasQuoteItem ? `${fmtPrice(total)} + báo giá` : fmtPrice(total))
+        : (hasQuoteItem ? 'Báo giá qua Zalo' : '0đ');
+      const shipEl = document.getElementById('shipStatus');
+      if (!entries.length) {
+        shipEl.textContent = 'Đơn giá đã gồm VAT · Miễn phí giao nội thành Đà Nẵng (≤15km) cho đơn từ 5.000.000đ.';
+      } else if (total >= 5000000) {
+        shipEl.textContent = '✓ Đủ điều kiện MIỄN PHÍ VẬN CHUYỂN nội thành Đà Nẵng (≤15km)!';
+      } else if (total === 0 && hasQuoteItem) {
+        shipEl.textContent = 'Bấm "Sao chép đơn hàng" rồi gửi Zalo 0934 486 779 để Duy Mạnh báo giá chi tiết trong 15 phút.';
+      } else {
+        shipEl.textContent = `Còn thiếu ${fmtPrice(5000000 - total)} để được miễn phí vận chuyển nội thành Đà Nẵng (≤15km).`;
+      }
+    }
+
+    function buildOrderSummary() {
+      const entries = Object.entries(cart);
+      if (!entries.length) return '';
+      let total = 0;
+      let hasQuoteItem = false;
+      const partyDate = (document.getElementById('partyDateInput')?.value || '').trim();
+      const partyLoc = (document.getElementById('partyLocInput')?.value || '').trim();
+      const lines = ['PHIẾU ĐẶT TIỆC CUỐI NĂM / BÁO GIÁ — THỰC PHẨM SẠCH DUY MẠNH (0934 486 779)'];
+      if (partyDate) lines.push(`• Thời gian đãi tiệc: ${partyDate}`);
+      if (partyLoc) lines.push(`• Số bàn / Địa điểm: ${partyLoc}`);
+      lines.push('--- DANH SÁCH MÂM TIỆC & MÓN CHỌN ---');
+      entries.forEach(([id, qty], i) => {
+        const item = allItemsMap[id];
+        if (item.price > 0) {
+          const sub = item.price * qty;
+          total += sub;
+          lines.push(`${i + 1}. ${item.name} x ${qty} ${item.unit} = ${fmtPrice(sub)}`);
+        } else {
+          hasQuoteItem = true;
+          lines.push(`${i + 1}. ${item.name} x ${qty} ${item.unit} (Nhờ báo giá trọn gói)`);
+        }
+      });
+      if (total > 0) {
+        lines.push(`TỔNG TẠM TÍNH (ĐÃ GỒM VAT): ${fmtPrice(total)}${hasQuoteItem ? ' (+ các mục báo giá)' : ''}`);
+      } else {
+        lines.push('NHỜ DUY MẠNH TƯ VẤN & BÁO GIÁ TIỆC CUỐI NĂM GIÚP MÌNH NHÉ!');
+      }
+      return lines.join('\n');
+    }
+
+    document.getElementById('copyOrderBtn').addEventListener('click', async () => {
+      const text = buildOrderSummary();
+      if (!text) { showToast('Vui lòng chọn ít nhất 1 sản phẩm trước!'); return; }
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast('Đã sao chép đơn hàng — Dán vào Zalo để gửi ngay!');
+      } catch {
+        showToast('Không thể tự sao chép, vui lòng gửi trực tiếp qua Zalo.');
+      }
+    });
+
+    const drawer = document.getElementById('quoteDrawer');
+    document.getElementById('openDrawerBtn').addEventListener('click', () => drawer.classList.add('open'));
+    document.getElementById('closeDrawerBtn').addEventListener('click', () => drawer.classList.remove('open'));
+    drawer.addEventListener('click', (e) => { if (e.target === drawer) drawer.classList.remove('open'); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeModal('certModal');
+        closeModal('prodModal');
+        drawer.classList.remove('open');
+      }
+    });
+
+    // ================= 3D FLIPBOOK ENGINE (5 LEAVES = 10 PAGES — YEAR-END CATERING EDITION) =================
+    const SPREAD_LABELS = [
+      'Bìa Trước · Menu Nhận Nấu Tiệc Cuối Năm 2026',
+      'Trang 2 – 3 · Set Mâm Tiệc Tất Niên & Thực Đơn Món Heo Rừng',
+      'Trang 4 – 5 · Món Tiệc Gà Vịt, Bia & Quà Biếu Tết Luxury',
+      'Trang 6 – 7 · Nguyên Liệu Tươi Sống Tự Nấu Tiệc & Nhà Hàng B2B',
+      'Trang 8 – 9 · Hồ Sơ Chứng Nhận ATTP & Đặt Lịch Tiệc Cuối Năm',
+      'Bìa Sau · Chúc Mừng Năm Mới — Duy Mạnh Foods!'
+    ];
+
+    function buildCompactRows(items, isDual = false) {
+      return items.map(item => {
+        if (item.subhead) {
+          return `<tr class="sub-row"><td colspan="${isDual ? 4 : 3}">${item.subhead}</td></tr>`;
+        }
+        const tagHtml = item.badge
+          ? `<span class="fp-tag ${item.badge.includes('OCOP') ? 'ocop' : ''}">${item.badge}</span>`
+          : '';
+        const waitHtml = item.wait ? `<span class="fp-tag wait">${item.wait}</span>` : '';
+        const addBtn = `<button class="fp-add" type="button" onclick="event.stopPropagation(); addToCart('${item.id}')" title="Thêm vào phiếu đặt hàng">+</button>`;
+
+        if (isDual) {
+          const p2 = item.price2
+            ? `<span class="price-val">${fmtPrice(item.price2)}</span><span class="price-unit">/${item.unit}</span>`
+            : `<span style="color:#B5AE9E;">—</span>`;
+          return `
+            <tr>
+              <td><div class="fp-item-title">${item.name} ${tagHtml}</div></td>
+              <td class="r"><span class="price-val">${fmtPrice(item.price)}</span><span class="price-unit">/${item.unit}</span></td>
+              <td class="r">${p2}</td>
+              <td class="c">${addBtn}</td>
+            </tr>
+          `;
+        }
+
+        const priceCell = item.price > 0
+          ? `<span class="price-val ${item.highlight ? 'highlight' : ''}">${fmtPrice(item.price)}</span><span class="price-unit">/${item.unit}</span>`
+          : `<span class="price-contact" style="font-size:0.65rem;padding:2px 6px;">Báo giá</span>`;
+        return `
+          <tr>
+            <td>
+              <div class="fp-item-title">${item.name} ${tagHtml} ${waitHtml}</div>
+              ${item.sub ? `<span class="fp-item-sub">${item.sub}</span>` : ''}
+            </td>
+            <td class="r">${priceCell}</td>
+            <td class="c">${addBtn}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function getFlipPagesHtml() {
+      const mainCerts = Object.entries(CERTIFICATES).filter(([, c]) => c.showInMainGrid);
+      const readyGaVit = MENU_GROUPS.gavit.filter(x => !x.subhead && (x.tags || []).includes('ready') && x.id !== 'gv-09');
+      const freshGaVit = MENU_GROUPS.gavit.filter(x => !x.subhead && ((x.tags || []).includes('fresh') || x.id === 'gv-09'));
+
+      // Page 1: Festive Year-End Catering Front Cover
+      const p1 = `
+        <div class="cover-face page-face page-front" style="border-radius:inherit;">
+          <div class="cover-content">
+            <div class="cover-logo-plaque">
+              <img src="assets/logo.png" alt="Logo Duy Mạnh Foods" />
+            </div>
+            <div>
+              <div class="festive-ribbon">✦ TIỆC TẤT NIÊN 2026 · NHẬN NẤU TIỆC TRỌN GÓI ✦</div>
+              <div class="cover-kicker">Công ty Cổ phần Sản xuất – Thương mại Duy Mạnh</div>
+              <div class="cover-title">MENU TIỆC<br/>CUỐI NĂM</div>
+              <p class="cover-sub">“Nhận nấu tiệc Tất Niên công ty, liên hoan gia đình tận nơi Đà Nẵng · Heo Rừng Chuẩn Tươi – Nóng Hổi Đậm Vị”</p>
+            </div>
+            <div class="cover-medallions">
+              <div class="cover-medallion">
+                <img src="assets/dish-xao-lan.jpg" alt="Món tiệc heo rừng đặc sản" />
+                <span>Mâm Tiệc<br/>Heo Rừng 6–7 Món</span>
+              </div>
+              <div class="cover-medallion">
+                <img src="assets/dish-gia-cay.jpg" alt="Giả cầy & Nướng riềng mẻ" />
+                <span>Giao Nóng<br/>Tận Nơi Tiệc</span>
+              </div>
+              <div class="cover-medallion">
+                <img src="assets/prod-dui-luxury.png" alt="Đùi Heo Rừng Luxury" />
+                <span>Quà Biếu Tết<br/>Đùi Luxury VIP</span>
+              </div>
+            </div>
+            <div class="cover-cert-pill">★★★★ OCOP 4 SAO ĐẦU TIÊN ĐÀ NẴNG · ISO 22000 · HACCP · VAT</div>
+            <button class="cover-open-cta" type="button" onclick="event.stopPropagation(); nextSpread();">
+              Mở Thực Đơn Tiệc Cuối Năm →
+            </button>
+            <div class="cover-meta-foot">
+              Nhận từ 1 mâm (6–10 khách) đến Đại tiệc 300+ khách · Báo giá trong 15 phút<br/>
+              Hotline / Zalo đặt tiệc: <strong style="color:#FDE8B4;">0934 486 779</strong> · Hòa Khánh, Đà Nẵng
+            </div>
+          </div>
+          <div class="corner-curl" aria-hidden="true"></div>
+        </div>
+      `;
+
+      // Page 2: 01 Set Mâm Tiệc Tất Niên Trọn Gói
+      const p2 = `
+        <div class="fp-inner">
+          <div class="fp-head">
+            <div class="fp-head-left">
+              <div class="fp-num">01</div>
+              <div>
+                <h3>Set Mâm Tiệc Tất Niên Trọn Gói</h3>
+                <small>Nhận nấu nóng từ 1 mâm đến tiệc công ty · Tùy biến theo ngân sách</small>
+              </div>
+            </div>
+            <span class="fp-pill" style="background:var(--ruby-soft);color:var(--ruby);border-color:rgba(158,42,43,0.22);">Tết 2026</span>
+          </div>
+          ${BANQUET_SETS.map(s => `
+            <div class="fp-set-card ${s.featured ? 'vip' : ''}">
+              <div class="fp-set-top">
+                <div>
+                  <div style="font-size:0.59rem;font-weight:800;letter-spacing:0.06em;color:var(--gold);text-transform:uppercase;">${s.kicker}</div>
+                  <h4>${s.name} <span style="font-family:'Be Vietnam Pro',sans-serif;font-size:0.65rem;font-weight:600;color:var(--muted);">(${s.guests})</span></h4>
+                </div>
+                <button class="fp-add" style="width:auto;padding:0 9px;font-size:0.67rem;height:24px;" type="button" onclick="event.stopPropagation(); addToCart('${s.id}')">+ Chọn mâm</button>
+              </div>
+              <div class="fp-set-dishes">${s.shortDishes}</div>
+            </div>
+          `).join('')}
+          <div style="background:linear-gradient(135deg,#123524,#1B4D35);color:#FFFDF7;border-radius:10px;padding:9px 11px;font-size:0.7rem;line-height:1.48;border:1px solid var(--gold);">
+            <strong style="color:var(--gold-bright);">✦ CAM KẾT DỊCH VỤ NẤU TIỆC DUY MẠNH:</strong><br/>
+            • 100% nguyên liệu <strong>thịt heo rừng tươi đạt chuẩn OCOP 4 Sao đầu tiên tại Đà Nẵng</strong>, nuôi thả VietGAHP, gắn chip RFID &amp; kiểm soát ATTP chuẩn ISO 22000 / HACCP.<br/>
+            • Giao nóng đúng giờ · <strong>Xuất hóa đơn VAT đầy đủ</strong> · <strong>Free ship nội thành Đà Nẵng ≤15km</strong> (đơn ≥5 triệu).
+          </div>
+        </div>
+        <div class="fp-footer"><span>← Lật về Bìa</span><strong>Trang 2 / 10</strong></div>
+      `;
+
+      // Page 3: 02 Thực Đơn Gọi Món Nấu Tiệc Heo Rừng (Tất cả món đặc sản!)
+      const p3 = `
+        <div class="fp-inner">
+          <div class="fp-head">
+            <div class="fp-head-left">
+              <div class="fp-num">02</div>
+              <div>
+                <h3>Thực Đơn Gọi Món Nấu Tiệc Heo Rừng</h3>
+                <small>Đặc sản bếp Duy Mạnh · Đặt trước 1–2 tiếng giao nóng tận nơi</small>
+              </div>
+            </div>
+            <span class="fp-pill">Bếp Duy Mạnh</span>
+          </div>
+          <div class="fp-photo-strip cols-4">
+            <div class="fp-photo-tile"><img src="assets/dish-xao-lan.jpg" alt="Thịt heo rừng xào lăn" /><span>Xào lăn</span></div>
+            <div class="fp-photo-tile"><img src="assets/dish-gia-cay.jpg" alt="Thịt heo rừng giả cầy" /><span>Giả cầy</span></div>
+            <div class="fp-photo-tile"><img src="assets/dish-nuong.png" alt="Thịt heo rừng nướng riềng mẻ" /><span>Nướng riềng mẻ</span></div>
+            <div class="fp-photo-tile"><img src="assets/dish-hap.jpg" alt="Thịt heo rừng hấp sả gừng" /><span>Hấp sả gừng</span></div>
+          </div>
+          <table class="fp-table">
+            <thead>
+              <tr><th>Món tiệc đặc sản</th><th class="r">Đơn giá</th><th class="c" style="width:34px;">+</th></tr>
+            </thead>
+            <tbody>${buildCompactRows(MENU_GROUPS.monnong)}</tbody>
+          </table>
+        </div>
+        <div class="fp-footer"><strong>Trang 3 / 10</strong><span>Món Tiệc Gà Vịt &amp; Quà Tết →</span></div>
+      `;
+
+      // Page 4: 03 Món Tiệc Gà, Vịt Thả Vườn & Đồ Uống Phục Vụ Tiệc
+      const p4 = `
+        <div class="fp-inner">
+          <div class="fp-head">
+            <div class="fp-head-left">
+              <div class="fp-num">03</div>
+              <div>
+                <h3>Món Tiệc Gà, Vịt Thả Vườn (Nóng Sẵn)</h3>
+                <small>Phục vụ kèm mâm tiệc cuối năm · Gà nướng &amp; Vịt hấp tặng 1 phần miến</small>
+              </div>
+            </div>
+            <span class="fp-pill">Có sẵn</span>
+          </div>
+          <div class="fp-photo-strip cols-2">
+            <div class="fp-photo-tile"><img src="assets/prod-thit-ga.jpg" alt="Gà ta nướng nguyên con" /><span>Gà ta nướng · Gà H’Mông hấp</span></div>
+            <div class="fp-photo-tile"><img src="assets/prod-thit-vit.jpg" alt="Vịt cỏ hấp" /><span>Vịt cỏ hấp (tặng miến)</span></div>
+          </div>
+          <table class="fp-table" style="margin-bottom:13px;">
+            <thead>
+              <tr><th>Món chế biến sẵn</th><th class="r">Đơn giá</th><th class="c" style="width:34px;">+</th></tr>
+            </thead>
+            <tbody>${buildCompactRows(readyGaVit)}</tbody>
+          </table>
+
+          <div class="fp-head" style="margin-top:6px;">
+            <div class="fp-head-left">
+              <div class="fp-num">🍺</div>
+              <div>
+                <h3>Đồ Uống Phục Vụ Tiệc Tất Niên</h3>
+                <small>Giao kèm mâm tiệc hoặc phục vụ tại chỗ</small>
+              </div>
+            </div>
+            <span class="fp-pill">Đã gồm VAT</span>
+          </div>
+          <table class="fp-table">
+            <tbody>${buildCompactRows(MENU_GROUPS.douong)}</tbody>
+          </table>
+        </div>
+        <div class="fp-footer"><span>← Trang trước</span><strong>Trang 4 / 10</strong></div>
+      `;
+
+      // Page 5: 04 Đặc Sản Chế Biến & Quà Biếu Tết Cao Cấp
+      const p5 = `
+        <div class="fp-inner">
+          <div class="fp-head">
+            <div class="fp-head-left">
+              <div class="fp-num">04</div>
+              <div>
+                <h3>Đặc Sản &amp; Quà Biếu Tết Cao Cấp</h3>
+                <small>Quà biếu đối tác &amp; khách VIP cuối năm · OCOP 3 Sao · ISO 22000</small>
+              </div>
+            </div>
+            <span class="fp-pill" style="background:var(--gold-soft);color:#8F5A00;">Quà Tết VIP</span>
+          </div>
+          <div class="fp-photo-strip cols-3">
+            <div class="fp-photo-tile" onclick="event.stopPropagation(); openProdModal('dui-heo-luxury')" style="cursor:pointer;">
+              <img src="assets/prod-dui-luxury.png" alt="Đùi Heo Rừng Luxury" />
+              <span>Đùi Luxury 2Tr</span>
+            </div>
+            <div class="fp-photo-tile" onclick="event.stopPropagation(); openProdModal('heo-gac-bep')" style="cursor:pointer;">
+              <img src="assets/prod-gac-bep.jpg" alt="Heo rừng gác bếp" />
+              <span>Gác bếp OCOP 3★</span>
+            </div>
+            <div class="fp-photo-tile" onclick="event.stopPropagation(); openProdModal('gio-thu')" style="cursor:pointer;">
+              <img src="assets/prod-gio-thu.jpg" alt="Giò thủ heo rừng" />
+              <span>Giò thủ OCOP 3★</span>
+            </div>
+          </div>
+          <table class="fp-table">
+            <thead>
+              <tr><th>Đặc sản biếu tặng &amp; khai vị</th><th class="r">Đơn giá</th><th class="c" style="width:34px;">+</th></tr>
+            </thead>
+            <tbody>${buildCompactRows(MENU_GROUPS.dacsan)}</tbody>
+          </table>
+          <div style="margin-top:9px;background:#FAF5E7;border:1px solid var(--line);border-radius:9px;padding:7px 10px;font-size:0.69rem;color:var(--muted);">
+            <strong style="color:var(--forest);">Quà Tết doanh nghiệp:</strong> Nhận in thiệp chúc mừng &amp; xuất hóa đơn VAT khi đặt hộp quà <em>Đùi Heo Rừng Luxury, Heo Gác Bếp, Giò Thủ OCOP 3 Sao</em>.
+          </div>
+        </div>
+        <div class="fp-footer"><strong>Trang 5 / 10</strong><span>Nguyên Liệu Tươi Sống →</span></div>
+      `;
+
+      // Page 6: 05 Thịt Heo Rừng Thả Rông Tươi Sống (Tự nấu tiệc / Đặt nguyên con)
+      const p6 = `
+        <div class="fp-inner">
+          <div class="fp-head">
+            <div class="fp-head-left">
+              <div class="fp-num">05</div>
+              <div>
+                <h3>Thịt Heo Rừng Tươi Sống (Tự Nấu Tiệc)</h3>
+                <small>OCOP 4 Sao đầu tiên tại Đà Nẵng · Nguyên con F1/F2 &amp; pha lóc · Chip RFID</small>
+              </div>
+            </div>
+            <span class="fp-pill">Đã gồm VAT</span>
+          </div>
+          <table class="fp-table">
+            <thead>
+              <tr><th>Sản phẩm tươi sống</th><th class="r">Đơn giá / kg</th><th class="c" style="width:34px;">+</th></tr>
+            </thead>
+            <tbody>${buildCompactRows(MENU_GROUPS.heorung)}</tbody>
+          </table>
+        </div>
+        <div class="fp-footer"><span>← Trang trước</span><strong>Trang 6 / 10</strong></div>
+      `;
+
+      // Page 7: 06 Thịt Bê Cỏ, Dê Núi & Gà Vịt Thỏ Tươi Sống (VietGAHP)
+      const p7 = `
+        <div class="fp-inner">
+          <div class="fp-head">
+            <div class="fp-head-left">
+              <div class="fp-num">06</div>
+              <div>
+                <h3>Bê Cỏ, Dê Núi &amp; Gà Vịt Thỏ Tươi</h3>
+                <small>Trang trại VietGAHP · Sơ chế sạch trong ngày · Đã gồm VAT</small>
+              </div>
+            </div>
+            <span class="fp-pill">VietGAHP</span>
+          </div>
+          <table class="fp-table" style="margin-bottom:10px;">
+            <thead>
+              <tr><th>Bê cỏ &amp; Dê núi móc hàm</th><th class="r">Đơn giá / kg</th><th class="c" style="width:32px;">+</th></tr>
+            </thead>
+            <tbody>${buildCompactRows(MENU_GROUPS.bede)}</tbody>
+          </table>
+          <table class="fp-table">
+            <thead>
+              <tr><th>Gà, Vịt, Thỏ thả rông</th><th class="r">Móc hàm</th><th class="r">Nội tạng</th><th class="c" style="width:32px;">+</th></tr>
+            </thead>
+            <tbody>${buildCompactRows(freshGaVit, true)}</tbody>
+          </table>
+        </div>
+        <div class="fp-footer"><strong>Trang 7 / 10</strong><span>Hồ Sơ Chứng Nhận →</span></div>
+      `;
+
+      // Page 8: Official Certifications Gallery (An tâm đặt tiệc công ty & gia đình)
+      const p8 = `
+        <div class="fp-inner">
+          <div class="fp-head">
+            <div class="fp-head-left">
+              <div class="fp-num">✓</div>
+              <div>
+                <h3>Chứng Nhận An Toàn Thực Phẩm</h3>
+                <small>Đầy đủ hồ sơ pháp lý cho tiệc công ty · Bấm ảnh xem bản gốc</small>
+              </div>
+            </div>
+            <span class="fp-pill">6 Chuẩn Pháp Lý</span>
+          </div>
+          <div class="fp-cert-grid">
+            ${mainCerts.map(([key, c]) => `
+              <div class="fp-cert-item" onclick="event.stopPropagation(); openCertModal('${key}')">
+                <img src="${c.img}" alt="${c.title}" />
+                <div>
+                  <span class="c-code">${c.code}</span>
+                  <h4>${c.title}</h4>
+                  <p>${c.validity}</p>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+          <div style="background:#FDF4DF;border:1px solid #E3C685;border-radius:9px;padding:8px 10px;">
+            <div style="font-size:0.68rem;font-weight:800;color:var(--ruby);margin-bottom:5px;">★★★★ OCOP 4 SAO THỊT TƯƠI ĐẦU TIÊN ĐÀ NẴNG · +2 SP OCOP 3 SAO:</div>
+            <div style="display:flex;gap:5px;flex-wrap:wrap;">
+              <button class="ocop-btn" style="padding:4px 9px;font-size:0.67rem;" type="button" onclick="event.stopPropagation(); openCertModal('ocop-tuoisong')">Heo rừng tươi (4★)</button>
+              <button class="ocop-btn" style="padding:4px 9px;font-size:0.67rem;" type="button" onclick="event.stopPropagation(); openCertModal('ocop-gacbep')">Heo gác bếp (3★)</button>
+              <button class="ocop-btn" style="padding:4px 9px;font-size:0.67rem;" type="button" onclick="event.stopPropagation(); openCertModal('ocop-giothu')">Giò thủ (3★)</button>
+              <button class="ocop-btn" style="padding:4px 9px;font-size:0.67rem;" type="button" onclick="event.stopPropagation(); openCertModal('top100')">TOP 100 DNT 2026</button>
+            </div>
+          </div>
+        </div>
+        <div class="fp-footer"><span>← Trang trước</span><strong>Trang 8 / 10</strong></div>
+      `;
+
+      // Page 9: Quy Trình Đặt Tiệc Cuối Năm & Liên Hệ
+      const p9 = `
+        <div class="fp-inner">
+          <div class="fp-head">
+            <div class="fp-head-left">
+              <div class="fp-num">☎</div>
+              <div>
+                <h3>Đặt Lịch Nấu Tiệc Cuối Năm</h3>
+                <small>Tư vấn thực đơn &amp; báo giá trọn gói trong 15 phút</small>
+              </div>
+            </div>
+            <span class="fp-pill">Hỗ trợ 24/7</span>
+          </div>
+          <div class="fp-stats-grid">
+            <div class="fp-stat"><strong>01 · Chọn Tiệc</strong><span>Chọn Set mâm hoặc gọi món lẻ</span></div>
+            <div class="fp-stat"><strong>02 · Chốt Lịch</strong><span>Báo số bàn, ngày giờ &amp; địa điểm</span></div>
+            <div class="fp-stat"><strong>03 · Nấu Nóng</strong><span>Bếp Duy Mạnh chế biến chuẩn ATTP</span></div>
+            <div class="fp-stat"><strong>04 · Giao Tận Nơi</strong><span>Đúng giờ · Xuất hóa đơn VAT đủ</span></div>
+          </div>
+          <div style="background:linear-gradient(135deg,#87191C,#A92224);color:#FFFDF7;border-radius:12px;padding:12px 14px;border:1.5px solid var(--gold-bright);margin-bottom:11px;">
+            <div style="font-size:0.77rem;font-weight:800;color:#FDE9B6;margin-bottom:3px;">🎁 ƯU ĐÃI ĐẶT TIỆC TẤT NIÊN 2026</div>
+            <p style="font-size:0.72rem;color:rgba(255,250,236,0.92);line-height:1.45;">
+              <strong>Miễn phí vận chuyển</strong> hóa đơn từ 5.000.000đ nội thành Đà Nẵng (≤ 15km). Đơn giá đã bao gồm VAT, hỗ trợ xuất hóa đơn đỏ nhanh cho công ty &amp; cơ quan.
+            </p>
+          </div>
+          <div style="background:#fff;border:1px solid var(--line);border-radius:11px;padding:10px 13px;font-size:0.75rem;line-height:1.62;margin-bottom:11px;">
+            <div><strong>Đơn vị:</strong> Công ty CP Sản xuất – Thương mại Duy Mạnh</div>
+            <div><strong>Địa chỉ:</strong> Thửa đất 47, tờ BĐ 20, Tổ DP Đại La, P. Hòa Khánh, TP. Đà Nẵng</div>
+            <div><strong>MST:</strong> 0402243789 · <strong>Phục vụ:</strong> 07:00 – 22:00 hằng ngày</div>
+            <div><strong>Hotline / Zalo đặt tiệc:</strong> <a href="tel:0934486779" onclick="event.stopPropagation()" style="color:var(--ruby);font-weight:800;text-decoration:none;">0934 486 779</a> · CSKH: 0904 398 779</div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+            <a class="btn-cta gold" style="justify-content:center;padding:9px 10px;font-size:0.76rem;" href="https://zalo.me/0934486779" target="_blank" rel="noopener" onclick="event.stopPropagation()">Chat Zalo Đặt Tiệc</a>
+            <button class="btn-cta outline" style="justify-content:center;padding:9px 10px;font-size:0.76rem;color:var(--forest);border-color:var(--forest);background:#fff;cursor:pointer;" type="button" onclick="event.stopPropagation(); document.getElementById('quoteDrawer').classList.add('open');">Mở Phiếu Đặt Tiệc</button>
+          </div>
+        </div>
+        <div class="fp-footer"><strong>Trang 9 / 10</strong><span>Đóng Bìa Sau →</span></div>
+      `;
+
+      // Page 10: Festive Back Cover
+      const p10 = `
+        <div class="cover-face page-face page-back" style="transform:none;border-radius:inherit;">
+          <div class="cover-content" style="justify-content:center;gap:16px;">
+            <div class="cover-logo-plaque">
+              <img src="assets/logo.png" alt="Logo Duy Mạnh Foods" />
+            </div>
+            <div>
+              <div class="festive-ribbon">✦ KÍNH CHÚC AN KHANG – THỊNH VƯỢNG ✦</div>
+              <div class="cover-kicker">Cảm ơn Quý khách &amp; Đối tác đã tin chọn</div>
+              <div class="cover-title" style="font-size:1.85rem;">DUY MẠNH FOODS</div>
+              <p class="cover-sub">“Trọn vị Tất Niên bên gia đình &amp; đồng nghiệp · Chất lượng tạo niềm tin, uy tín tạo giá trị.”</p>
+            </div>
+            <div class="cover-cert-pill">Hotline / Zalo đặt tiệc: 0934 486 779 · thucphamsachduymanh.com</div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;">
+              <button class="cover-open-cta" type="button" onclick="event.stopPropagation(); goToSpread(0);">↺ Lật Lại Bìa Đầu</button>
+              <button class="btn-top" type="button" onclick="event.stopPropagation(); setViewMode('single');" style="padding:10px 16px;">↓ Xem Đầy Đủ Bên Dưới</button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      return [p1, p2, p3, p4, p5, p6, p7, p8, p9, p10];
+    }
+
+    const TOTAL_LEAVES = 5;
+    let currentSpread = 0; // 0 = Front Cover, 1..4 = Open Spreads, 5 = Back Cover
+    let mobilePageIdx = 0; // 0..9
+    let flipPagesCache = [];
+
+    function renderFlipbook() {
+      flipPagesCache = getFlipPagesHtml();
+      const bookEl = document.getElementById('flipBook');
+      bookEl.innerHTML = '';
+
+      for (let i = 0; i < TOTAL_LEAVES; i++) {
+        const leaf = document.createElement('div');
+        leaf.className = 'leaf';
+        leaf.dataset.leaf = i;
+
+        const frontHtml = flipPagesCache[i * 2];
+        const backHtml = flipPagesCache[i * 2 + 1];
+
+        // Leaf 0 front is full cover-face, Leaf 4 back is full cover-face
+        const frontWrapper = (i === 0)
+          ? frontHtml.replace('style="border-radius:inherit;"', '')
+          : `<div class="page-face page-front">${frontHtml}</div>`;
+
+        const backWrapper = (i === TOTAL_LEAVES - 1)
+          ? backHtml.replace('style="transform:none;border-radius:inherit;"', '')
+          : `<div class="page-face page-back">${backHtml}</div>`;
+
+        leaf.innerHTML = frontWrapper + backWrapper;
+
+        leaf.addEventListener('click', (e) => {
+          if (e.target.closest('button, a, .fp-mini-card, .fp-cert-item, .fp-photo-tile')) return;
+          if (leaf.classList.contains('flipped')) {
+            prevSpread();
+          } else {
+            nextSpread();
+          }
+        });
+
+        bookEl.appendChild(leaf);
+      }
+
+      updateFlipState();
+      renderMobilePage();
+    }
+
+    let _zTimer = null;
+    function updateFlipState(prevSpreadVal = currentSpread) {
+      const bookEl = document.getElementById('flipBook');
+      bookEl.classList.remove('state-cover', 'state-open', 'state-back');
+      if (currentSpread === 0) bookEl.classList.add('state-cover');
+      else if (currentSpread === TOTAL_LEAVES) bookEl.classList.add('state-back');
+      else bookEl.classList.add('state-open');
+
+      const leaves = document.querySelectorAll('#flipBook .leaf');
+      const minIdx = Math.min(prevSpreadVal, currentSpread);
+      const maxIdx = Math.max(prevSpreadVal, currentSpread);
+
+      // Elevate moving leaves cleanly above both stacks during the flip arc
+      leaves.forEach((leaf, idx) => {
+        const isFlipped = idx < currentSpread;
+        if (idx >= minIdx && idx < maxIdx) {
+          leaf.style.zIndex = 20 + (currentSpread > prevSpreadVal ? (maxIdx - idx) : (idx - minIdx));
+        }
+        leaf.classList.toggle('flipped', isFlipped);
+      });
+
+      clearTimeout(_zTimer);
+      _zTimer = setTimeout(() => {
+        leaves.forEach((leaf, idx) => {
+          const isFlipped = idx < currentSpread;
+          leaf.style.zIndex = isFlipped ? (idx + 1) : (TOTAL_LEAVES - idx);
+        });
+      }, 390);
+
+      document.getElementById('prevSpreadBtn').disabled = (currentSpread === 0);
+      document.getElementById('nextSpreadBtn').disabled = (currentSpread === TOTAL_LEAVES);
+      document.getElementById('spreadIndicator').textContent = SPREAD_LABELS[currentSpread] || '';
+
+      document.querySelectorAll('#chapterBar .chap-btn').forEach(btn => {
+        btn.classList.toggle('active', Number(btn.dataset.spread) === currentSpread);
+      });
+    }
+
+    function goToSpread(n) {
+      const prev = currentSpread;
+      currentSpread = Math.max(0, Math.min(TOTAL_LEAVES, n));
+      updateFlipState(prev);
+      // Sync mobile page index smoothly
+      if (currentSpread === 0) mobilePageIdx = 0;
+      else if (currentSpread === TOTAL_LEAVES) mobilePageIdx = 9;
+      else mobilePageIdx = currentSpread * 2 - 1;
+      renderMobilePage();
+    }
+    function nextSpread() { if (currentSpread < TOTAL_LEAVES) goToSpread(currentSpread + 1); }
+    function prevSpread() { if (currentSpread > 0) goToSpread(currentSpread - 1); }
+
+    function renderMobilePage() {
+      const card = document.getElementById('mobileFlipCard');
+      if (!card || !flipPagesCache.length) return;
+      card.style.animation = 'none';
+      void card.offsetWidth;
+      card.style.animation = 'mobFlipIn 0.34s ease';
+
+      let html = flipPagesCache[mobilePageIdx];
+      // Ensure cover faces fill nicely in mobile card
+      html = html.replace('page-face page-front', '').replace('page-face page-back', '');
+      card.innerHTML = html;
+
+      document.getElementById('mobPageLabel').textContent = `Trang ${mobilePageIdx + 1} / ${flipPagesCache.length}`;
+      document.getElementById('mobPrevBtn').disabled = (mobilePageIdx === 0);
+      document.getElementById('mobNextBtn').disabled = (mobilePageIdx === flipPagesCache.length - 1);
+    }
+
+    function stepMobilePage(delta) {
+      mobilePageIdx = Math.max(0, Math.min(flipPagesCache.length - 1, mobilePageIdx + delta));
+      renderMobilePage();
+      // Sync chapter highlight
+      const approxSpread = mobilePageIdx === 0 ? 0 : (mobilePageIdx === 9 ? 5 : Math.ceil(mobilePageIdx / 2));
+      document.querySelectorAll('#chapterBar .chap-btn').forEach(btn => {
+        btn.classList.toggle('active', Number(btn.dataset.spread) === approxSpread);
+      });
+    }
+
+    function setViewMode(mode) {
+      document.getElementById('btnModeFlip').classList.toggle('active', mode === 'flip');
+      document.getElementById('btnModeSingle').classList.toggle('active', mode === 'single');
+      if (mode === 'flip') {
+        document.getElementById('flipbookView').scrollIntoView({ behavior: 'smooth' });
+      } else {
+        document.getElementById('singlePageView').scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    function goToChapter(spreadIdx) {
+      goToSpread(spreadIdx);
+      document.getElementById('flipbookView').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function navJump(spreadIdx, selector) {
+      goToSpread(spreadIdx);
+      document.getElementById('btnModeFlip').classList.remove('active');
+      document.getElementById('btnModeSingle').classList.add('active');
+      const el = document.querySelector(selector);
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Highlight topbar pill based on scroll position
+    window.addEventListener('scroll', () => {
+      const sp = document.getElementById('singlePageView');
+      if (!sp) return;
+      const inLower = sp.getBoundingClientRect().top <= 140;
+      document.getElementById('btnModeFlip').classList.toggle('active', !inLower);
+      document.getElementById('btnModeSingle').classList.toggle('active', inLower);
+    }, { passive: true });
+
+    // Keyboard & Touch Swipe Support for Flipbook
+    document.addEventListener('keydown', (e) => {
+      if (document.activeElement && ['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+      if (document.querySelector('.modal-backdrop.open, .drawer-backdrop.open')) return;
+      if (e.key === 'ArrowRight') nextSpread();
+      if (e.key === 'ArrowLeft') prevSpread();
+    });
+
+    let touchStartX = 0;
+    const flipViewEl = document.getElementById('flipbookView');
+    flipViewEl.addEventListener('touchstart', (e) => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+    flipViewEl.addEventListener('touchend', (e) => {
+      const dx = e.changedTouches[0].screenX - touchStartX;
+      if (Math.abs(dx) < 48) return;
+      const isMobile = window.innerWidth <= 920;
+      if (dx < 0) { isMobile ? stepMobilePage(1) : nextSpread(); }
+      else { isMobile ? stepMobilePage(-1) : prevSpread(); }
+    }, { passive: true });
+
+    // ================= INITIALIZE =================
+    renderBanquetSets();
+    renderFeatured();
+    renderStandardTable('tbl-heorung', MENU_GROUPS.heorung);
+    renderStandardTable('tbl-dacsan', MENU_GROUPS.dacsan);
+    renderStandardTable('tbl-monnong', MENU_GROUPS.monnong);
+    renderStandardTable('tbl-bede', MENU_GROUPS.bede);
+    renderDualTable('tbl-gavit', MENU_GROUPS.gavit);
+    renderStandardTable('tbl-douong', MENU_GROUPS.douong);
+    renderCertifications();
+    renderFlipbook();
+    renderCart();
+  </script>
+</body>
+</html>
