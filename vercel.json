@@ -3,21 +3,79 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/(home|trang-chu|menu|thuc-don)", "destination": "/", "permanent": true },
-    { "source": "/(bang-gia|gia|bao-gia)", "destination": "/#bang-gia", "permanent": true },
-    { "source": "/(dat-tiec|tiec-tat-nien|set-tiec-tat-nien)", "destination": "/#set-tiec-tat-nien", "permanent": true },
-    { "source": "/(heo-rung-tuoi|thit-heo-rung)", "destination": "/#heo-rung-tuoi", "permanent": true },
-    { "source": "/(qua-tet|qua-bieu|dac-san)", "destination": "/#dac-san-che-bien", "permanent": true },
-    { "source": "/chung-nhan", "destination": "/#chung-nhan", "permanent": true },
-    { "source": "/(lien-he|contact)", "destination": "/#lien-he", "permanent": true },
-    { "source": "/san-pham", "destination": "/#san-pham-web", "permanent": true },
-    { "source": "/assets/:name([a-z0-9-]+)\\.(png|jpg)", "destination": "/assets/:name.webp", "permanent": true }
+    {
+      "source": "/assets/prod-thit-vit.:ext(png|jpg|webp)",
+      "destination": "/assets/dish-vit-hap.webp",
+      "permanent": true
+    },
+    {
+      "source": "/(home|trang-chu|menu|thuc-don)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/(bang-gia|gia|bao-gia)",
+      "destination": "/#bang-gia",
+      "permanent": true
+    },
+    {
+      "source": "/(dat-tiec|tiec-tat-nien|set-tiec-tat-nien)",
+      "destination": "/#set-tiec-tat-nien",
+      "permanent": true
+    },
+    {
+      "source": "/(heo-rung-tuoi|thit-heo-rung)",
+      "destination": "/#heo-rung-tuoi",
+      "permanent": true
+    },
+    {
+      "source": "/(qua-tet|qua-bieu|dac-san)",
+      "destination": "/#dac-san-che-bien",
+      "permanent": true
+    },
+    {
+      "source": "/chung-nhan",
+      "destination": "/#chung-nhan",
+      "permanent": true
+    },
+    {
+      "source": "/(lien-he|contact)",
+      "destination": "/#lien-he",
+      "permanent": true
+    },
+    {
+      "source": "/san-pham",
+      "destination": "/#san-pham-web",
+      "permanent": true
+    },
+    {
+      "source": "/assets/:name([a-z0-9-]+)\\.(png|jpg)",
+      "destination": "/assets/:name.webp",
+      "permanent": true
+    }
   ],
   "headers": [
-    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }] },
-    { "source": "/(.*)", "headers": [
-      { "key": "X-Content-Type-Options", "value": "nosniff" },
-      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
-    ] }
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
   ]
 }
