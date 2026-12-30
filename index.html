@@ -1353,6 +1353,7 @@
       gap: 18px;
       margin-bottom: 38px;
     }
+    @media (min-width: 1041px) { .feat-card:last-child:nth-child(3n+1) { grid-column: 2; } }
     .feat-card {
       background: var(--paper);
       border: 1px solid var(--line);
@@ -2715,17 +2716,33 @@ Báo giá trọn gói / gói tiệc
 </div>
 <div class="feat-card">
 <div class="feat-img-wrap">
-<img src="assets/prod-thit-de.webp" alt="Thịt Bê Cỏ &amp; Dê Núi Tươi Sạch" loading="lazy">
+<img src="assets/prod-dui-be.webp" alt="Thịt Bê Cỏ Tươi" loading="lazy">
 <div class="feat-badges">
 <span class="badge badge-green">VietGAHP</span><span class="badge badge-gold">Đủ VAT</span>
 </div>
 </div>
 <div class="feat-body">
-<h3>Thịt Bê Cỏ &amp; Dê Núi Tươi Sạch</h3>
-<p class="feat-desc">Bê cỏ móc hàm, đùi bê nguyên, dê núi nguyên con (có/không đầu), đùi dê nguyên tảng &amp; lòng dê — tươi sạch mỗi ngày.</p>
+<h3>Thịt Bê Cỏ Tươi</h3>
+<p class="feat-desc">Bê cỏ móc hàm và đùi bê nguyên, sơ chế sạch trong ngày.</p>
 <div class="feat-foot">
-<div class="feat-price">195.000đ – 900.000đ <small>/kg</small></div>
-<button class="btn-mini" type="button" onclick="openProdModal('thit-de-be')">Xem chi tiết</button>
+<div class="feat-price">195.000đ – 500.000đ <small>/kg</small></div>
+<button class="btn-mini" type="button" onclick="openProdModal('thit-be')">Xem chi tiết</button>
+</div>
+</div>
+</div>
+<div class="feat-card">
+<div class="feat-img-wrap">
+<img src="assets/prod-thit-de.webp" alt="Thịt Dê Núi Tươi" loading="lazy">
+<div class="feat-badges">
+<span class="badge badge-green">VietGAHP</span><span class="badge badge-gold">Đủ VAT</span>
+</div>
+</div>
+<div class="feat-body">
+<h3>Thịt Dê Núi Tươi</h3>
+<p class="feat-desc">Dê núi nguyên con (có/không đầu), đùi dê nguyên tảng và lòng dê, tươi sạch mỗi ngày.</p>
+<div class="feat-foot">
+<div class="feat-price">470.000đ – 900.000đ <small>/kg</small></div>
+<button class="btn-mini" type="button" onclick="openProdModal('thit-de')">Xem chi tiết</button>
 </div>
 </div>
 </div>
@@ -3880,17 +3897,31 @@ Báo giá trọn gói / gói tiệc
         ]
       },
       {
-        id: 'thit-de-be',
-        name: 'Thịt Bê Cỏ & Dê Núi Tươi Sạch',
+        id: 'thit-be',
+        name: 'Thịt Bê Cỏ Tươi',
+        img: 'assets/prod-dui-be.webp',
+        badges: [{ text: 'VietGAHP', cls: 'badge-green' }, { text: 'Đủ VAT', cls: 'badge-gold' }],
+        priceText: '195.000đ – 500.000đ',
+        unitText: '/kg',
+        short: 'Bê cỏ móc hàm và đùi bê nguyên, sơ chế sạch trong ngày.',
+        url: 'https://thucphamsachduymanh.com/san-pham/',
+        specs: [
+          '<strong>Chứng nhận trang trại:</strong> VietGAHP (Bò thịt, Dê thịt, Lợn, Gà thịt, Vịt thịt — Mã VietGAP-CN-18-17-48-26-01).',
+          '<strong>Sản phẩm sẵn có:</strong> Bê cỏ móc hàm 195k/kg, Đùi bê nguyên 500k/kg.'
+        ]
+      },
+      {
+        id: 'thit-de',
+        name: 'Thịt Dê Núi Tươi',
         img: 'assets/prod-thit-de.webp',
         badges: [{ text: 'VietGAHP', cls: 'badge-green' }, { text: 'Đủ VAT', cls: 'badge-gold' }],
-        priceText: '195.000đ – 900.000đ',
+        priceText: '470.000đ – 900.000đ',
         unitText: '/kg',
-        short: 'Bê cỏ móc hàm, đùi bê nguyên, dê núi nguyên con (có/không đầu), đùi dê nguyên tảng & lòng dê — tươi sạch mỗi ngày.',
+        short: 'Dê núi nguyên con (có/không đầu), đùi dê nguyên tảng và lòng dê, tươi sạch mỗi ngày.',
         url: 'https://thucphamsachduymanh.com/san-pham/thit-de/',
         specs: [
           '<strong>Chứng nhận trang trại:</strong> VietGAHP (Bò thịt, Dê thịt, Lợn, Gà thịt, Vịt thịt — Mã VietGAP-CN-18-17-48-26-01).',
-          '<strong>Sản phẩm sẵn có:</strong> Bê cỏ móc hàm 195k/kg, Đùi bê nguyên 500k/kg, Dê nguyên con 750k–800k/kg, Đùi dê 900k/kg, Lòng dê 470k/kg.'
+          '<strong>Sản phẩm sẵn có:</strong> Dê nguyên con 750k–800k/kg, Đùi dê 900k/kg, Lòng dê 470k/kg.'
         ]
       },
       {
